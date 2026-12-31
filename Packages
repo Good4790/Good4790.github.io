@@ -69,3 +69,19 @@ Size: 88786
 MD5sum: 4163d13e29a9878a1278b82ae692fb1b
 SHA256: 67a767a6c164fd245e24a4b85663187357b1c35872ce3e4dccb423cffdc12a90
 
+Package: org.coolstar.sileo
+Name: Sileo
+Version: 2.5.1-20
+Author: wwg151 <wwg151@users.noreply.github.com>
+Maintainer: wwg151 <wwg151@users.noreply.github.com>
+Description: A modern APT package manager frontend
+Architecture: iphoneos-arm64e
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), ellekit (>= 1.2-3), coreutils (>= 8.32-4), dpkg (>= 1.20.0), apt (>= 2.3.0), libzstd1
+Section: Packaging
+Icon: https://getsileo.app/img/icon.png
+SileoDepiction: https://featuredpage.getsileo.app/depiction.json
+Filename: debs/org.coolstar.sileo_2.5.1-20_iphoneos-arm64e.deb
+Size: 4523176
+MD5sum: dfa9403bead64de3e885b37fd231de72
+SHA256: 6872f0132d67006a0875d1a6dd43655ed13848b5f5330c4f9ec9b784c96af87c
+

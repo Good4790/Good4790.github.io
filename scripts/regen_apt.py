@@ -27,7 +27,7 @@ Version: 1.2
 Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: 飘散的烟 · 插件源（SwapTune / ActionBar Reborn / NewTerm3 / DYYY）
+Description: 飘散的烟 · 插件源（SwapTune / Sileo / ActionBar Reborn / NewTerm3 / DYYY）
 Date: %s
 MD5Sum:
  %s %d Packages
