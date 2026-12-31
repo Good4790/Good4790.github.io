@@ -6,10 +6,10 @@ Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: 飘散的烟 · 插件源（SwapTune / Sileo / ActionBar Reborn / NewTerm3 / DYYY）
-Date: Thu, 31 Dec 2026 19:11:24 +0000
+Date: Thu, 31 Dec 2026 19:42:51 +0000
 MD5Sum:
- 55e95ff9f2f15a746a692ca24e373773 3598 Packages
- 561530193224eaeb2750cda589318138 1998 Packages.gz
+ 0551b4570620b94217416d3a711ee9fc 30877 Packages
+ 2ae962d11ce7c6f92b0375b4c6139462 13476 Packages.gz
 SHA256:
- 268379e6abe841de4dd6596ae80f012d66738d670d18efa7fb5608b13858a053 3598 Packages
- 8a542ec8bd1e303f13f9311bc755df5fdcd65b0a129bdd630e544d0dadda93dd 1998 Packages.gz
+ cc191dddfaa5e2386a9095d809e239fef948ffa15048963e24ae2306cc5035d1 30877 Packages
+ c319a367f22a1a8ea0048170aeb4592e95c927291716f86b1be5c487ffba6c05 13476 Packages.gz

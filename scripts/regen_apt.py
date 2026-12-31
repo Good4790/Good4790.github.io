@@ -42,3 +42,7 @@ SHA256:
        dg("Packages.gz", "sha256"), os.path.getsize("Packages.gz"))
 open("Release", "w").write(release)
 print("indexed %d packages" % len(entries))
+
+# 顺手重生成首页
+import subprocess as _sp, sys as _sys
+_sp.call([_sys.executable, "scripts/gen_index.py"])

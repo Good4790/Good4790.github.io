@@ -1,18 +1,236 @@
-Package: netskao.actionbarreborns
-Name: ActionBar Reborn (Dock Fix)
-Version: 1.1-2+fix1
+Package: byg.iosios.net.jibocleaner
+Version: 1.5.3-2
+Section: 系统增强
+Maintainer: 搬运工
+Depends: firmware (>= 15.0)
 Architecture: iphoneos-arm64e
-Section: Netskao-Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate
-Pre-Depends: rootless-compat(>= 0.9)
-Installed-Size: 984
-Maintainer: Good4790 <good4790@users.noreply.github.com>
-Author: Netskao (fix layer by Good4790)
-Description: 键盘底部显示[撤销][选择][粘贴]按钮；修复弹出键盘时按钮随机不跟随出现的问题。
-Filename: debs/ActionBarReborn_1.1-2_fix1_arm64e.deb
-Size: 192436
-MD5sum: 1d4e66f936ce2df305ef720a1eb8b0fc
-SHA256: 31cf8bdfd6903baf9230787d830befe0f20bff286d8320bb248d6778884c0951
+Installed-Size: 3704
+Name: 垃圾清道夫
+Author: 季伯腾
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+Description: 全盘扫描清理工具（IPA/DEB/缓存/日志/孤儿容器/残留插件/dpkg缓存/重复文件），支持后台续扫！安装后插件图标在桌面，并不一定每个人都能扫描出那么多垃圾，因机而异。删除之后数据会先在回收站，可以确认没问题后再彻底删除！数据无价，可以先试试！
+Filename: debs/byg.iosios.net.jibocleaner_1.5.3-2_iphoneos-arm64e.deb
+Size: 2822096
+MD5sum: ba14ed5b59cd5e137b57223adc4fad56
+SHA256: b9caaff628ddb5a3c77a594592d2e6468444245028706f20217c57452b2ff688
+
+Package: cn.zqbb.hello.memorystatus
+Description: Set memorystatus to avoid being killed by the system
+Maintainer: zqbb
+Author: zqbb
+Name: Hello Memory Status
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl
+Section: zqbb Tweaks
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.memorystatus
+Architecture: iphoneos-arm64e
+Version: 3.9.0-9
+Installed-Size: 13952
+Filename: debs/cn.zqbb.hello.memorystatus_3.9.0-9_iphoneos-arm64e.deb
+Size: 4003512
+MD5sum: 335a97c396e708f59f28f45f0b8976e2
+SHA256: 656b457f0d5931f093e72286cc3bb754178d0f2135af4b8ebbc41af69c3dfe0b
+
+Package: com.0sbmcachefree.tweak
+Name: 0SBMCacheFree
+Version: 2.1.6
+Architecture: iphoneos-arm64e
+Description: 熄屏后自动释放 SpringBoard、backboardd、mediaserverd 三个进程的缓存，降低它们的物理内存占用，全程不结束任何进程
+Maintainer: 飘散的烟
+Author: 飘散的烟
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Installed-Size: 180
+Tag: purpose::extension, compatible_min::ios15.0
+Filename: debs/com.0sbmcachefree.tweak_2.1.6_iphoneos-arm64e.deb
+Size: 15248
+MD5sum: 30f1deb1f3858f00d0158cd5703dfef4
+SHA256: 75aa30a1034c8db4a1f61fff4e3798256faca64480104e15dcdc20b13336d219
+
+Package: com.Axs.cracklock
+Name: 熄屏幻术
+Description: 熄屏幻术（FadeCraft）—— 十六种熄屏动画（碎屏 / 像素消散 / 百叶窗 / 信号故障 / CRT 关机 / 竖条翻牌 / 旋涡吸入 / 灰烬升腾 / 风沙吹散 / 条带垂落 / 波纹扭曲 / 方块散开 / 螺旋甩出 / 漆皮剥落 / 灯管熄灭 / 烟尘飘散），每种可单独调参。
+Maintainer: 7513
+Author: 7513
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 1.0.4-fix1-arm64e
+Installed-Size: 1408
+Icon: https://axs66.github.io/pro/icon/cracklock.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/cracklock/js.json
+ .
+ arm64e 单架构构建：ShatterLock.dylib 与 ShatterLockPrefs 均只保留 arm64e slice。
+ 修复：动画播放期间再次收到熄屏/自动锁屏请求时会立刻执行真正的休眠，导致动画中途消失；改为等待当前动画播放完毕再由其完成回调执行休眠。同时把看门狗超时从 3.0s 放宽到 4.2s，使其不再早于动画自身上限（4.0s）触发。
+Filename: debs/com.axs.cracklock_1.0.4-fix1-arm64e_iphoneos-arm64e.deb
+Size: 1138272
+MD5sum: 6af7abbb4fbb6096c157ce61a545606a
+SHA256: c3145e5521ab4c9ba0bec3bacf8bd32212675f3fd32c7775acb9b5dfd03a780f
+
+Package: com.baidu.ime.globefix
+Name: 百度输入法 地球键修复
+Description: 让百度输入法在 NewTerm 3（以及其它自定义输入视图）里也显示左下角的小地球切换键。原理是把键盘扩展进程里的 needsInputModeSwitchKey 强制为 true。仅支持 arm64e 设备。
+Maintainer: 豆包
+Author: 豆包
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 14.0)
+Architecture: iphoneos-arm64e
+Version: 1.7-1+debug
+Installed-Size: 228
+Filename: debs/com.baidu.ime.globefix_1.7-1+debug_iphoneos-arm64e.deb
+Size: 30482
+MD5sum: a3a5307165c5a0712f55977f68343642
+SHA256: 102ca8433ee68ce0f450c5158d76a8ab26767dca8b1bb49fe1818a50f78520c2
+
+Package: com.bazik1337.ios2627anims
+Name: iOS 27 Animations
+Description: iOS 27 应用打开/关闭动画（精灵效果）与通知中心图标飞入动画，已汉化
+ 原版说明：iOS 27 app open/close animations with the genie effect, and the Notification Center icon fly-in.
+Maintainer: bazik1337
+Author: bazik1337 (@bazik1337)
+Homepage: https://t.me/ba31k_tweaks
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios27animsreborn, com.bazik.codexgenie27, com.bazik.genie27
+Replaces: com.bazik.codexgenie27
+Icon: https://repo.ba31k.com/CydiaIcon.png
+Architecture: iphoneos-arm64
+Version: 1.5.6-1
+Installed-Size: 604
+Filename: debs/com.bazik1337.ios2627anims_1.5.6-1_iphoneos-arm64.deb
+Size: 74980
+MD5sum: 9e0b52a260117e669a97ac2a733d33af
+SHA256: e3018e82fd89952e83ee483ed1fdf4fe7525eeaab3becac8c44c9e5d7c97529d
+
+Package: com.bazik1337.ios27animsreborn
+Name: iOS 27 Animations Reborn CN
+Version: 1.0.0~beta2.2+cn8
+Architecture: iphoneos-arm64
+Description: 汉化增强版：iOS 27 风格动画（精灵式应用过渡、图标飞入、通知中心透明背景）。cn8 修复「滑条和数值不生效」：此前倍率只乘在作者自建的几个 CAAnimation 时长上，且同时乘了 setSpeed:，两者互相抵消；系统过渡的真实节奏来自弹簧参数，因此看起来毫无反应。现改为乘在弹簧周期 setResponse: 与沉降时长 settlingDuration 上，去掉会抵消的速度点；滑条改用 showValue 实时显示右侧数值，「数值」行可点击输入精确值（回车提交）。
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Maintainer: bazik1337 <https://t.me/bazik1337>
+Author: bazik1337 <https://t.me/bazik1337>, CN localization build
+Section: Tweaks
+Homepage: https://t.me/ba31k_tweaks
+Icon: https://repo.ba31k.com/depictions/com.bazik1337.ios27animsreborn/icon.png
+Depiction: https://repo.ba31k.com/depictions/com.bazik1337.ios27animsreborn/
+Filename: debs/com.bazik1337.ios27animsreborn_1.0.0_beta2.2+cn8_iphoneos-arm64.deb
+Size: 83770
+MD5sum: 2be9754c12f10a33057fe4c1fe84cccc
+SHA256: b001c35cc939c27cd31f7090efad2be8b908d084674e72ce08ff80595f649f11
+
+Package: com.ct.cleaner
+Name: CtCleaner
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Depends: mobilesubstrate
+Maintainer: 飘散的烟
+Author: 飘散的烟
+Description: 中国电信 App 清理插件。登录完成即提前进首页、缩短广告读秒；
+  隐藏首页活动横幅、AI 助理卡与数字人楼层，余额卡与信息流上移补位消留白；
+  我的页隐藏服务足迹行、默认选中已订业务并左移补位、隐藏精选标签；
+  设置页剔除三条合规清单行；底栏隐藏星播客 Tab 并均分重排其余按钮。
+Filename: debs/com.ct.cleaner_1.0.0_iphoneos-arm64e.deb
+Size: 54864
+MD5sum: 37d14e45fa45edce06b3e29ce984ad0e
+SHA256: 63f0857967ecd1f3801cbc77bab8bc45ef9a12d70c5e67407e8430085becd11b
+
+Package: com.ct.probe
+Name: CtProbe
+Section: Tweaks
+Depends: mobilesubstrate
+Maintainer: SaandanYan
+Author: SaandanYan
+Description: Theos-built loader probe for CtClient diagnosis.
+Architecture: iphoneos-arm64
+Version: 1.0.0-1+debug
+Installed-Size: 88
+Filename: debs/com.ct.probe_1.0.0-1+debug_iphoneos-arm64.deb
+Size: 2948
+MD5sum: 42b8ad0ce89aaa144b7a3a529b1bcdb2
+SHA256: b83a68960fcdd0f5ae9969605d819cf2b56c30f8b1cf99c31a22014e20ef60d7
+
+Package: com.custom.ctclient.donk
+Name: 电信优化（白屏根治版 v5）
+Version: 4.9.1.5-5
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Maintainer: 清野
+Author: 清野
+Depends: mobilesubstrate
+Description: 本版为 4.9.1.5 的定向修复构建 v5（仅 arm64e，iPhone 14 Pro / iOS 16.1.2）。
+ 【v5 重点·白屏根治】已实测确认：关掉插件冷启动不白、只有开屏广告；开着插件白 1 秒。
+ 即白屏不是「盖层被压住」，而是插件在开机 80ms 就把开屏广告扒掉，而 App 自己的首页那时
+ 还没建好（真机约 1 秒），中间那 1 秒就是空窗，也就是白屏。
+ 本版把「扒广告」的时机从「开机 80ms」改为「自家盖层已构建完成那一帧」：
+ 广告清理入口由判断「已清理过」改为判断「盖层顶栏 0x807b0 是否已存在」，未就绪直接返回。
+ 于是开屏广告会一直遮到首页真正出来的那一刻，广告与盖层在同一帧交接，白屏帧不再被绘制。
+ 副作用：冷启动会看到开屏广告约 0.9 秒（与未装插件时一样长，不会额外多留）。
+ 【保留 v4】盖层 window 暂空时走复用分支，不再整只重建后再置前。
+ 【保留 v3】第三个抓取抽点仍是 2.0s 兜底，前两点 0.08s / 0.6s，节流 0.3s、二次刷新 60ms。
+ 【偏移修正】CTBalanceFix 清节流写入 +0x80aa0 -> +0x809a0。
+ 【关于页面显示 --】实测为 App 自身未绑定号码（顶部显示「设置手机号」）时的原生空态，
+ 插件照原样显示，属正确行为；登录/绑定号码后即恢复真实数值。
+ 话费修正：账单欠费时首页标签与金额显示红色「欠费金额」。
+ 中国电信整页重构：首页换成清爽盖层，只留话费、流量语音与常用入口。
+ - 话费账单：主卡大字显示，点按直达详细账单
+ - 流量语音：双半卡并排，实时数据自动抓取
+ - 常用入口：搜索、服务大厅、客服、充话费直达
+ - 原版切换：右上角一键互切
+Filename: debs/com.custom.ctclient.donk_4.9.1.5-5_iphoneos-arm64e.deb
+Size: 368012
+MD5sum: 4bfcf303a9628217b985bf4b129df774
+SHA256: c39276bcc16bf2657c66695b85375b200aae1dba510e1c9b7a4ebc82ad73a5d7
+
+Package: com.dao.sileo
+Name: Sileo(RootHide)
+Version: 2.5.1-15
+Author: Amy While
+Maintainer: 刀刀
+Description: 刀刀补充汉化，并在插件列表左侧增加架构指示器(arm64e → 绿色、arm64 → 蓝色、arm → 橙色、all → 灰色)，可识别刀刀源内的 RootHidePatcher 中文版，也识别 UmbraPatcher，转换插件一条龙。
+Architecture: iphoneos-arm64e
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Section: 嗨-系统
+Replaces: org.coolstar.sileo
+Filename: debs/com.dao.sileo_2.5.1-15_iphoneos-arm64e.deb
+Size: 3007044
+MD5sum: 5af78982ca71f7a59a5a177bed40d6a7
+SHA256: bf91b95e2dc7ae5dcdf9e09ace54d34348d670049c659325238439695c628d16
+
+Package: com.example.noticelisttweak
+Section: Tweaks
+Installed-Size: 929
+Maintainer: YUE
+Architecture: iphoneos-arm64e
+Version: 10.0.0
+Depends: mobilesubstrate, preferenceloader
+Pre-Depends: rootless-compat (>= 0.9)
+Description: Rootless notification-list, app-icon and banner dust effects for iOS 16; experimental device test.
+Name: 通知消散
+Author: YUE
+icon: https://huayuarc.github.io/icon/noticelisttweak.png
+Filename: debs/com.example.noticelisttweak_10.0.0_iphoneos-arm64e.deb
+Size: 238468
+MD5sum: 3154acc448d9fc78b3ecc21197ea8d1b
+SHA256: 0a0e6ecf94e2046bb2e91730c9757a58832b7fc2af1c03207a7e5d3bff8402dd
+
+Package: com.example.tweakdemo
+Name: TweakDemo
+Description: Theos 编译环境验证用示例插件
+Maintainer: example
+Author: example
+Section: Tweaks
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Installed-Size: 88
+Filename: debs/com.example.tweakdemo_0.0.1_iphoneos-arm64.deb
+Size: 2324
+MD5sum: 05541a402d3b27fb9e871f9de557d85c
+SHA256: cbe244dbe5e9370fd2e28c82e9c8d46a6b243d663a1c22ba48518db07d0ea13c
 
 Package: com.huami.dyyy
 Name: DYYY
@@ -27,10 +245,411 @@ Icon: https://Mieing.Github.io/repo/file/TikTok.png
 Architecture: iphoneos-arm
 Version: 4.0.0
 Installed-Size: 1220
-Filename: debs/DYYY_4.0.0-stable_arm64.deb
+Filename: debs/com.huami.dyyy_4.0.0_iphoneos-arm.deb
 Size: 350144
 MD5sum: 9dd6778e13e0bb0dd96776a12391e4f7
 SHA256: c99dfd3a6b693f04124918cc0a3421695960ef386bfb8ba23965fa6da0435210
+
+Package: com.i27port.ios27anims
+Name: I27 Animation Port
+Version: 0.2.0
+Architecture: iphoneos-arm64
+Description: iOS 27 style motion port for rootless jailbreaks (widget morph, notification center roll, in-app menu, switcher).
+Maintainer: I27Port
+Author: I27Port
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Installed-Size: 628
+Filename: debs/com.i27port.ios27anims_0.2.0_iphoneos-arm64.deb
+Size: 45396
+MD5sum: f811e097268e1eed6963aa08902ee6d2
+SHA256: 1c053f5e3348ff0069d18e2f0f694c5a735731414a21e373e6ce987c873a3073
+
+Package: com.iosdump.appdata.downgradefix
+Name: AppData Downgrade Fix
+Description: 给 AppData 的降级购买补齐 ASDPurchase 账户字段并抑制确认面板（注入 appstored）
+Maintainer: local
+Author: local
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate
+Architecture: iphoneos-arm64
+Version: 0.1
+Installed-Size: 88
+Filename: debs/com.iosdump.appdata.downgradefix_0.1_iphoneos-arm64.deb
+Size: 6046
+MD5sum: 21f5c648ce5aba43853752f4b1c4477d
+SHA256: ed81226f544d410b311d1f796bf5122d618318ef184585ebfcfd9c0ba669cf9a
+
+Package: com.iosdump.appdata
+Name: AppData
+Version: 2.7.5.2
+Description: 在主屏幕查看应用数据与管理应用
+Section: Tweaks
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Conflicts:com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
+Architecture: iphoneos-arm64e
+Author: iosdump
+Maintainer: iosdump
+Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/com.iosdump.appdata_2.7.5.2_iphoneos-arm64e.deb
+Size: 1817940
+MD5sum: bde6c13c5f3266432c03c74d1d5faaf8
+SHA256: 7aee42420d2890207a8a08ae0390d444cd8def9cbeec21ad5daeae56f092f7b7
+
+Package: com.iyaway.swapmem
+Name: SwapMem
+Description: Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection.
+Maintainer: Banana
+Author: gavin & Banana
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 19.0), preferenceloader, libkrw0 (>= 1.1.0), libkrw0-dopamine
+Conflicts: com.gavin.swapfix, com.iyaway.swapmem.test
+Replaces: com.iyaway.swapmem.test
+Architecture: iphoneos-arm64e
+Version: 1.2.2
+Installed-Size: 1475
+Filename: debs/com.iyaway.swapmem_1.2.2_iphoneos-arm64e.deb
+Size: 219412
+MD5sum: 9fd525b35aa3ebc3acdc5e749fa82755
+SHA256: ae3901ea186eb998cf1cfa67a900ea47a0386b33f70c867ef5e4d1bf359cc178
+
+Package: com.jtisvn.animations
+Name: iOS 27 动画（Roothide）
+Description: 模拟 iOS 27 风格的系统转场动画
+ 主要效果：App 打开/关闭时的“精灵”飞入动画、图标缩放与高斯模糊过渡、
+ 上滑回主屏与后台卡片切换的弹性动效。
+ 可调参数（偏好域 com.bazik1337.ios2627anims，可用 Filza 或偏好编辑器修改，作用按键名整理）：
+ · Enabled —— 总开关，关闭后所有效果停止
+ · Genie —— 精灵/变形网格（mesh）飞入动画
+ · IconFlyIn —— 图标飞入缩放动效
+ · Intensity —— 动画强度（数值越大形变越明显）
+ · SlowFactor —— 动画慢放倍率（1 为原速，大于 1 变慢）
+ · GestureBounce —— 手势结束时的回弹
+ 本包为中文汉化重签版：插件本体不含界面文字，汉化内容为包信息与上述参数说明；
+ dylib 已用 ldid 重新做 ad-hoc 签名（arm64 / arm64e 双架构）。
+Maintainer: bazik1337
+Author: bazik1337
+Section: Tweaks
+SileoDepiction: https://jtisvn.github.io/sileodepictions/iOS27Anima.json
+Depiction: http://jtisvn.github.io/depiction/iOS27Anima.html
+Icon: https://jtisvn.github.io/sectionIcons/iOS27Anima.png
+Depends: mobilesubstrate, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.4.7-1zh
+Installed-Size: 256
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/com.jtisvn.animations_1.4.7-1zh_iphoneos-arm64e.deb
+Size: 33216
+MD5sum: 76e49ae2f9c53cbae983da7d1c50834d
+SHA256: f37f2c450e9ab3a7bd696c39188dd1a96594ab778fa2559ede7c64526997c47d
+
+Package: com.lclrc.hammerit
+Name: Hammer It
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, com.opa334.ccsupport, com.opa334.libsandy, firmware (>= 14.0)
+Description: Control your text or translate as you wish.
+Maintainer: lclrc(SquidForce)
+Author: lclrc(SquidForce)
+Section: Tweaks
+Icon: file:///var/jb/Library/PreferenceBundles/HammerItPrefs.bundle/HammerIt@3x.png
+Architecture: iphoneos-arm64e
+Version: 1.7.1+r1
+Installed-Size: 3808
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/com.lclrc.hammerit_1.7.1+r1_iphoneos-arm64e.deb
+Size: 982608
+MD5sum: f2bab3a1388bc390e39fc7ff859f1837
+SHA256: 61a91a0550be1c066ff72ba4204ae73559ec036470596dfa112ac4a5124c42b5
+
+Package: com.piaosan.appcachefree
+Name: AppCacheFree
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Description: 不结束进程的内存回落：只对开关打开的 App 生效，把 malloc 空闲页归还、触发一次内存警告、裁剪 NSURLCache 内存段，通常可让 phys_footprint 回落 20–35%。
+Depends: firmware (>= 15.0), preferenceloader
+Section: Tweaks
+Maintainer: 飘散的烟
+Author: 飘散的烟
+Installed-Size: 420
+Filename: debs/com.piaosan.appcachefree_1.0.0_iphoneos-arm64e.deb
+Size: 76480
+MD5sum: 22dc4e6ed6a8f536b623d42c54783108
+SHA256: b6ef225b5da89e74049997f2741f9abd5c702ef3fb23af4b0f0d2452e01334e0
+
+Package: com.piaosan.dyadfix
+Name: DYAdFix
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Description: 抖音极速版广告播放器修复：广告关闭即拆播放器与渲染层、退到后台关闭广告模块、拆完回收内存，不结束进程。
+Depends: firmware (>= 15.0), preferenceloader
+Section: Tweaks
+Maintainer: 飘散的烟
+Author: 飘散的烟
+Installed-Size: 520
+Filename: debs/com.piaosan.dyadfix_1.0.0_iphoneos-arm64e.deb
+Size: 90600
+MD5sum: 5191a89f3eb67b68d88b6f4d244d9821
+SHA256: 35b66d8940238b2212f38944a4755065c23a42a25a53670c450ca59318907625
+
+Package: com.piaosandeyan.dnsfast
+Name: DNSFast
+Version: 1.1.0
+Architecture: iphoneos-arm64e
+Description: 自动测试 9 组公共 DNS 的 TCP 握手延迟，联网时自动切到最快的一组，网络变化后重新检测；面板含总开关、实时运行状态与各服务器延迟。
+Depends: firmware (>= 15.0), preferenceloader
+Section: Networking
+Maintainer: piaosandeyan
+Author: 飘散的烟
+Installed-Size: 248
+Filename: debs/com.piaosandeyan.dnsfast_1.1.0_iphoneos-arm64e.deb
+Size: 91608
+MD5sum: 73e28c2969b0aa025749c13f0aabcd50
+SHA256: f2d5caceb44cd2ace8edd6dc9728e7e8e3df4bfec8bc46f6d229d83261348dab
+
+Package: com.piaosanyan.kugousvip
+Name: KuGou SVIP Unlock
+Description: Local SVIP state rewriter for Kugou Music iOS (recursive JSON patch, fixes nested vipinfo)
+Maintainer: piaosanyande
+Author: piaosanyande
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.6.0
+Installed-Size: 220
+Filename: debs/com.piaosanyan.kugousvip_1.6.0_iphoneos-arm64e.deb
+Size: 20074
+MD5sum: a095b1b4cf42e45f76d1c1345ea4257a
+SHA256: 434cef721f063e5e5fc06ef738f27bd92ba7932b84ea22d63e7a256001c18f43
+
+Package: com.ps.baidutbad
+Name: BaiduTBad
+Version: 2.0.0
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Depends: mobilesubstrate
+Maintainer: 飘散的烟
+Author: 飘散的烟
+Description: 百度贴吧去广告 + 界面精简（Loon 插件 Tieba_remove_ads 规则改写为 App 内网络层改写）
+ 开屏与云端配置类广告、首页信息流广告、帖内广告、吧头/吧内推广一并清理；
+ 底栏去掉「视频」Tab 并重排；「我的」页去掉创作中心胶囊与多余入口，
+ 只留我的帖子/我的收藏/浏览历史（我的帖子沿用我的收藏的镂空图标）；
+ 日志 /var/mobile/Library/Logs/BaiduTBad.log
+Filename: debs/com.ps.baidutbad_2.0.0_iphoneos-arm64e.deb
+Size: 112448
+MD5sum: 9f72b592fb92607dd4e7811c3f44981b
+SHA256: e9c6d154ea3709d65df3178ad0ad0f1c2969422696c1012c3577414c954162f2
+
+Package: com.ps.polyfills
+Name: Polyfills（简体中文汉化）
+Description: 向 iOS WebView 注入 JavaScript polyfill。
+ 本包为 2.37.0-ios16.2 的简体中文汉化重打包版本：设置页界面、开关与各项说明均已汉化。保留原版 iOS 16.x 重打包修复（GitHub 页面排版塌陷：把 Media Queries 4 的区间语法改写为 min-/max- 形式，覆盖 @media 与 @container 的 `or` 列表），区间改写改为单次带缓存的遍历、滚动时延后执行并按样式表 URL 缓存，同时移除了对 com.ps.customsecheaders 的硬依赖。
+Maintainer: PoomSmart
+Author: PoomSmart
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, com.ps.polyfillsregexp (>= 1.3.1)
+Suggests: com.ps.customsecheaders
+Depiction: https://poomsmart.github.io/repo/depictions/polyfills.html
+SileoDepiction: https://poomsmart.github.io/repo/sileodepictions/polyfills.json
+Architecture: iphoneos-arm64
+Version: 2.37.0-ios16.2-zh2
+Installed-Size: 2228
+Filename: debs/com.ps.polyfills_2.37.0-ios16.2-zh2_iphoneos-arm64.deb
+Size: 319668
+MD5sum: f749ab03880694d252a3eea2331c48e3
+SHA256: 11f64a8036930679ec5db4bdf1eb7319e3c86ab5fdacd2e42eed887656f0a3ee
+
+Package: com.sahinkaa.blockappupdates
+Name: 阻止应用更新
+Description: 按应用单独阻止 App Store 更新（支持 rootless / roothide，iOS 15 及以上）。
+Maintainer: sahinkaa/ichitaso
+Author: sahinkaa • ichitaso
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate
+Depiction: https://cydia.ichitaso.com/depiction/blockappupdates.html
+SileoDepiction: https://cydia.ichitaso.com/depiction/blockappupdates.json
+Icon: https://raw.githubusercontent.com/ichitaso/file/refs/heads/main/images/BlockAppUpdates/icon%403x.png
+Homepage: https://github.com/sahinkaa/BlockAppUpdates
+Architecture: iphoneos-arm64e
+Version: 1.0.5
+Installed-Size: 692
+Filename: debs/com.sahinkaa.blockappupdates_1.0.5_iphoneos-arm64e.deb
+Size: 93444
+MD5sum: a173288fbdb3d2c89d884cb3f6353dfd
+SHA256: e1305b5199d25ae65886730f4993a3653a3a7fb5a90a0d30c660d02828a87724
+
+Package: com.squidforce.hammerit.netopt
+Name: HammerIt Net Optimizer
+Description: 为 HammerIt 的内置翻译/OCR 请求做联网优化：超时收敛、失败重试、连接复用、可选代理。
+Maintainer: lclrc
+Author: lclrc
+Section: Tweaks
+Depends: mobilesubstrate, com.lclrc.hammerit (>= 1.7.0), firmware (>= 14.0)
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Installed-Size: 112
+Filename: debs/com.squidforce.hammerit.netopt_1.0.2_iphoneos-arm64.deb
+Size: 9132
+MD5sum: abc53e7e27d88999bed4fb476cb3ebbb
+SHA256: b28347ce5b9f2f18203bb8cc4381d074def086916f8456e3b803d76e6b6e2422
+
+Package: com.zaka.jibocleaner
+Name: 清道夫
+Description: 全盘扫描清理工具（IPA/DEB/缓存/日志/孤儿容器/残留插件/dpkg缓存/重复文件），支持后台续扫
+Maintainer: 季伯腾
+Author: 季伯腾
+Section: Utilities
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.7.0
+Installed-Size: 3976
+Filename: debs/com.zaka.jibocleaner_1.7.0_iphoneos-arm64e.deb
+Size: 2915540
+MD5sum: 27a8c5f336fa4545c5d729070e591a04
+SHA256: c4ce175e448b14400e97c06c7e7e8e7fe7f21684ae5988980cf0509980767292
+
+Package: com.zeng.safaritranslate
+Name: Safari自动翻译
+Description: Safari 自动翻译 —— 打开非中文网页时自动把正文译成简体中文。
+ 功能：
+ · 自动识别非中文页面并整页翻译，中英文混排的界面词也一并处理
+ · Safari「aA」菜单内置「自动翻译」入口，紧跟「翻译为简体中文」下方
+ · 二级菜单可选择翻译接口：自动 / 谷歌 / 必应 / Edge / 有道 / 苹果端侧
+ · 每个接口前有呼吸小圆点，实时显示网络握手状态（绿=通、红=不通）
+ · 支持手动「刷新网络」重测各接口连通性，连点不崩
+ · 启动即自动探测各接口，国内接口测国内线路、国外接口测国外节点
+ · 免费接口优先，失败自动切换下一条通道；译文本地缓存
+ · 二级菜单点选接口即时生效，菜单不关闭，可来回比较
+ 作者：飘散的烟
+Depends: mobilesubstrate
+Depiction:
+Homepage:
+Maintainer: 飘散的烟
+Author: 飘散的烟
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 452
+Filename: debs/com.zeng.safaritranslate_1.0.0_iphoneos-arm64e.deb
+Size: 92046
+MD5sum: 6a3b9b5105f37b38ecd90134e60408a9
+SHA256: 3ae796ac853de1d43c90059652ee61c0c0a0ea30288eb200c0b4172adbee111d
+
+Package: com.zeng.sileo.archindicator
+Name: Sileo 架构指示器补丁
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Description: 独立版架构指示器，适用于任意 Sileo 2.x。在插件列表单元格左侧绘制 3×20pt 圆角竖条：arm64e 绿、arm64 蓝、arm 橙、all 灰。
+Maintainer: 飘散的烟
+Author: 飘散的烟
+Section: Tweaks
+Depends: firmware (>= 11.0)
+Filename: debs/com.zeng.sileo.archindicator_1.0.3_iphoneos-arm64e.deb
+Size: 8048
+MD5sum: fb3264446b36800b483bde806d7e5ae0
+SHA256: 5e2a7e2bf983d0a323788bfeac11927a430c463f5d059c5068d44067816257c2
+
+Package: dev.pear.swaptune
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Description: 读写 iOS 的 memorystatus 与 swap 内核参数：能写的走 sysctl，写不动的直接改内核变量；越狱重启后由守护进程自动重新套用，并可给指定 App 提高内存优先级。
+Name: SwapTune
+Author: 飘散的烟
+Maintainer: 飘散的烟
+Section: Utilities
+Depends: firmware (>= 15.0), preferenceloader
+Installed-Size: 344
+Filename: debs/dev.pear.swaptune_1.0.0_iphoneos-arm64e.deb
+Size: 88786
+MD5sum: 4163d13e29a9878a1278b82ae692fb1b
+SHA256: 67a767a6c164fd245e24a4b85663187357b1c35872ce3e4dccb423cffdc12a90
+
+Package: eg.anubistweaks.translux
+Name: TransLux (Roothide)
+Description: Advanced translation integration for iOS with OCR support. Adds translation buttons to text selection menus across all apps. Includes Snapper 3 integration for image OCR and translation. Supports Google, Baidu, ModernMT, Microsoft translation engines and Youdao, Yandex OCR engines. Features customizable UI, app whitelist.
+Maintainer: AnubisTweaks
+Author: AnubisTweaks
+Section: Tweaks
+SileoDepiction: https://jtisvn.github.io/sileodepictions/TransLux.json
+Depiction: http://jtisvn.github.io/depiction/TransLux.html
+Icon: https://jtisvn.github.io/sectionIcons/TransLux.png
+Depends: mobilesubstrate, firmware (>= 15.0), preferenceloader, com.opa334.altlist (>= 1.0.4)
+Architecture: iphoneos-arm64e
+Version: 1.6
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/eg.anubistweaks.translux_1.6_iphoneos-arm64e.deb
+Size: 2085472
+MD5sum: 5ad74bb686606ad17da19d2dcded5999
+SHA256: b550112e06f4d4284c05686e30d5ec56d972fdc17e7638863e2b2e8bf9570a1b
+
+Package: iya.banana.ios27animation
+Name: iOS27 Animation
+Description: 已公益
+Maintainer: 小菜
+Author: 小菜
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 19.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64e
+Version: 2.2-2
+Installed-Size: 2136
+Filename: debs/iya.banana.ios27animation_2.2-2_iphoneos-arm64e.deb
+Size: 539472
+MD5sum: 17467d08c1f13cf310334857a9e0fff2
+SHA256: d22af8e89f92c8b227fe7d7d0820d0244e0dee7ae0664ea497613add8dcd3cfa
+
+Package: local.qqallinone.control
+Section: Tweaks
+Maintainer: Hao
+Architecture: iphoneos-arm64e
+Version: 20.0
+Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
+ 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
+ 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
+ 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
+ 素材与语音包独立存放，QQ 升级不丢。
+ .
+ 防撤回改用二进制函数指针拦截：在撤回回调入口替换函数指针，消息不进撤回流程，
+ QQ 也不会清理图片缓存；未命中或异常时自动回退原来的属性层方案，不影响原有保留能力。
+ 拦截后按 seq 补回「已撤回 · 本地保留」标记，重启 QQ 后仍然保留。
+ .
+ 20.0：修复一些已知问题。
+Name: QQ彩虹糖
+Author: Hao
+Icon: file:///var/jb/Library/Application%20Support/QQRainbowCandy/icon.png
+Filename: debs/local.qqallinone.control_20.0_iphoneos-arm64e.deb
+Size: 1524388
+MD5sum: 4a9b3aa6f07a41df0281d2caf5a5429a
+SHA256: 05ca7ef8127a3ea6570889e08a773d1822253451318e24b660da75f8ccb84e16
+
+Package: netskao.actionbarreborns
+Name: ActionBar Reborn (Dock Fix)
+Version: 1.1-2+fix1
+Architecture: iphoneos-arm64e
+Section: Netskao-Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate
+Pre-Depends: rootless-compat(>= 0.9)
+Installed-Size: 984
+Maintainer: Good4790 <good4790@users.noreply.github.com>
+Author: Netskao (fix layer by Good4790)
+Description: 键盘底部显示[撤销][选择][粘贴]按钮；修复弹出键盘时按钮随机不跟随出现的问题。
+Filename: debs/netskao.actionbarreborns_1.1-2+fix1_iphoneos-arm64e.deb
+Size: 192436
+MD5sum: 1d4e66f936ce2df305ef720a1eb8b0fc
+SHA256: 31cf8bdfd6903baf9230787d830befe0f20bff286d8320bb248d6778884c0951
+
+Package: org.coolstar.sileo
+Name: Sileo
+Version: 2.5.1-20
+Author: wwg151 <wwg151@users.noreply.github.com>
+Maintainer: wwg151 <wwg151@users.noreply.github.com>
+Description: A modern APT package manager frontend
+Architecture: iphoneos-arm64e
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), ellekit (>= 1.2-3), coreutils (>= 8.32-4), dpkg (>= 1.20.0), apt (>= 2.3.0), libzstd1
+Section: Packaging
+Icon: https://getsileo.app/img/icon.png
+SileoDepiction: https://featuredpage.getsileo.app/depiction.json
+Filename: debs/org.coolstar.sileo_2.5.1-20_iphoneos-arm64e.deb
+Size: 4523176
+MD5sum: dfa9403bead64de3e885b37fd231de72
+SHA256: 6872f0132d67006a0875d1a6dd43655ed13848b5f5330c4f9ec9b784c96af87c
 
 Package: ws.hbang.newterm33
 Name: NewTerm 3 Beta汉化版
@@ -49,39 +668,8 @@ Tag: compatible_min::ios14.0
 Architecture: iphoneos-arm64e
 Version: 3.0.7
 Installed-Size: 25736
-Filename: debs/NewTerm3_3.0.7_arm64e.deb
+Filename: debs/ws.hbang.newterm33_3.0.7_iphoneos-arm64e.deb
 Size: 5366556
 MD5sum: 2c6bc0923cbbdf1c9e43cf27d798095a
 SHA256: 7d8c4631c3d300fd4d0180796be2ffe4bff0988b66853463ead019755daff86a
-
-Package: dev.pear.swaptune
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Description: 读写 iOS 的 memorystatus 与 swap 内核参数：能写的走 sysctl，写不动的直接改内核变量；越狱重启后由守护进程自动重新套用，并可给指定 App 提高内存优先级。
-Name: SwapTune
-Author: 飘散的烟
-Maintainer: 飘散的烟
-Section: Utilities
-Depends: firmware (>= 15.0), preferenceloader
-Installed-Size: 344
-Filename: debs/SwapTune_1.0.0_arm64e.deb
-Size: 88786
-MD5sum: 4163d13e29a9878a1278b82ae692fb1b
-SHA256: 67a767a6c164fd245e24a4b85663187357b1c35872ce3e4dccb423cffdc12a90
-
-Package: org.coolstar.sileo
-Name: Sileo
-Version: 2.5.1-20
-Author: wwg151 <wwg151@users.noreply.github.com>
-Maintainer: wwg151 <wwg151@users.noreply.github.com>
-Description: A modern APT package manager frontend
-Architecture: iphoneos-arm64e
-Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), ellekit (>= 1.2-3), coreutils (>= 8.32-4), dpkg (>= 1.20.0), apt (>= 2.3.0), libzstd1
-Section: Packaging
-Icon: https://getsileo.app/img/icon.png
-SileoDepiction: https://featuredpage.getsileo.app/depiction.json
-Filename: debs/org.coolstar.sileo_2.5.1-20_iphoneos-arm64e.deb
-Size: 4523176
-MD5sum: dfa9403bead64de3e885b37fd231de72
-SHA256: 6872f0132d67006a0875d1a6dd43655ed13848b5f5330c4f9ec9b784c96af87c
 
