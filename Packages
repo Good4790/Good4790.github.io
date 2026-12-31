@@ -48,79 +48,6 @@ Size: 15248
 MD5sum: 30f1deb1f3858f00d0158cd5703dfef4
 SHA256: 75aa30a1034c8db4a1f61fff4e3798256faca64480104e15dcdc20b13336d219
 
-Package: com.Axs.cracklock
-Name: 熄屏幻术
-Description: 熄屏幻术（FadeCraft）—— 十六种熄屏动画（碎屏 / 像素消散 / 百叶窗 / 信号故障 / CRT 关机 / 竖条翻牌 / 旋涡吸入 / 灰烬升腾 / 风沙吹散 / 条带垂落 / 波纹扭曲 / 方块散开 / 螺旋甩出 / 漆皮剥落 / 灯管熄灭 / 烟尘飘散），每种可单独调参。
-Maintainer: 7513
-Author: 7513
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Architecture: iphoneos-arm64e
-Version: 1.0.4-fix1-arm64e
-Installed-Size: 1408
-Icon: https://axs66.github.io/pro/icon/cracklock.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/cracklock/js.json
- .
- arm64e 单架构构建：ShatterLock.dylib 与 ShatterLockPrefs 均只保留 arm64e slice。
- 修复：动画播放期间再次收到熄屏/自动锁屏请求时会立刻执行真正的休眠，导致动画中途消失；改为等待当前动画播放完毕再由其完成回调执行休眠。同时把看门狗超时从 3.0s 放宽到 4.2s，使其不再早于动画自身上限（4.0s）触发。
-Filename: debs/com.axs.cracklock_1.0.4-fix1-arm64e_iphoneos-arm64e.deb
-Size: 1138272
-MD5sum: 6af7abbb4fbb6096c157ce61a545606a
-SHA256: c3145e5521ab4c9ba0bec3bacf8bd32212675f3fd32c7775acb9b5dfd03a780f
-
-Package: com.baidu.ime.globefix
-Name: 百度输入法 地球键修复
-Description: 让百度输入法在 NewTerm 3（以及其它自定义输入视图）里也显示左下角的小地球切换键。原理是把键盘扩展进程里的 needsInputModeSwitchKey 强制为 true。仅支持 arm64e 设备。
-Maintainer: 豆包
-Author: 豆包
-Section: Tweaks
-Depends: mobilesubstrate, firmware (>= 14.0)
-Architecture: iphoneos-arm64e
-Version: 1.7-1+debug
-Installed-Size: 228
-Filename: debs/com.baidu.ime.globefix_1.7-1+debug_iphoneos-arm64e.deb
-Size: 30482
-MD5sum: a3a5307165c5a0712f55977f68343642
-SHA256: 102ca8433ee68ce0f450c5158d76a8ab26767dca8b1bb49fe1818a50f78520c2
-
-Package: com.bazik1337.ios2627anims
-Name: iOS 27 Animations
-Description: iOS 27 应用打开/关闭动画（精灵效果）与通知中心图标飞入动画，已汉化
- 原版说明：iOS 27 app open/close animations with the genie effect, and the Notification Center icon fly-in.
-Maintainer: bazik1337
-Author: bazik1337 (@bazik1337)
-Homepage: https://t.me/ba31k_tweaks
-Section: Tweaks
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.bazik1337.ios27animsreborn, com.bazik.codexgenie27, com.bazik.genie27
-Replaces: com.bazik.codexgenie27
-Icon: https://repo.ba31k.com/CydiaIcon.png
-Architecture: iphoneos-arm64
-Version: 1.5.6-1
-Installed-Size: 604
-Filename: debs/com.bazik1337.ios2627anims_1.5.6-1_iphoneos-arm64.deb
-Size: 74980
-MD5sum: 9e0b52a260117e669a97ac2a733d33af
-SHA256: e3018e82fd89952e83ee483ed1fdf4fe7525eeaab3becac8c44c9e5d7c97529d
-
-Package: com.bazik1337.ios27animsreborn
-Name: iOS 27 Animations Reborn CN
-Version: 1.0.0~beta2.2+cn8
-Architecture: iphoneos-arm64
-Description: 汉化增强版：iOS 27 风格动画（精灵式应用过渡、图标飞入、通知中心透明背景）。cn8 修复「滑条和数值不生效」：此前倍率只乘在作者自建的几个 CAAnimation 时长上，且同时乘了 setSpeed:，两者互相抵消；系统过渡的真实节奏来自弹簧参数，因此看起来毫无反应。现改为乘在弹簧周期 setResponse: 与沉降时长 settlingDuration 上，去掉会抵消的速度点；滑条改用 showValue 实时显示右侧数值，「数值」行可点击输入精确值（回车提交）。
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
-Maintainer: bazik1337 <https://t.me/bazik1337>
-Author: bazik1337 <https://t.me/bazik1337>, CN localization build
-Section: Tweaks
-Homepage: https://t.me/ba31k_tweaks
-Icon: https://repo.ba31k.com/depictions/com.bazik1337.ios27animsreborn/icon.png
-Depiction: https://repo.ba31k.com/depictions/com.bazik1337.ios27animsreborn/
-Filename: debs/com.bazik1337.ios27animsreborn_1.0.0_beta2.2+cn8_iphoneos-arm64.deb
-Size: 83770
-MD5sum: 2be9754c12f10a33057fe4c1fe84cccc
-SHA256: b001c35cc939c27cd31f7090efad2be8b908d084674e72ce08ff80595f649f11
-
 Package: com.ct.cleaner
 Name: CtCleaner
 Version: 1.0.0
@@ -152,38 +79,6 @@ Filename: debs/com.ct.probe_1.0.0-1+debug_iphoneos-arm64.deb
 Size: 2948
 MD5sum: 42b8ad0ce89aaa144b7a3a529b1bcdb2
 SHA256: b83a68960fcdd0f5ae9969605d819cf2b56c30f8b1cf99c31a22014e20ef60d7
-
-Package: com.custom.ctclient.donk
-Name: 电信优化（白屏根治版 v5）
-Version: 4.9.1.5-5
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Maintainer: 清野
-Author: 清野
-Depends: mobilesubstrate
-Description: 本版为 4.9.1.5 的定向修复构建 v5（仅 arm64e，iPhone 14 Pro / iOS 16.1.2）。
- 【v5 重点·白屏根治】已实测确认：关掉插件冷启动不白、只有开屏广告；开着插件白 1 秒。
- 即白屏不是「盖层被压住」，而是插件在开机 80ms 就把开屏广告扒掉，而 App 自己的首页那时
- 还没建好（真机约 1 秒），中间那 1 秒就是空窗，也就是白屏。
- 本版把「扒广告」的时机从「开机 80ms」改为「自家盖层已构建完成那一帧」：
- 广告清理入口由判断「已清理过」改为判断「盖层顶栏 0x807b0 是否已存在」，未就绪直接返回。
- 于是开屏广告会一直遮到首页真正出来的那一刻，广告与盖层在同一帧交接，白屏帧不再被绘制。
- 副作用：冷启动会看到开屏广告约 0.9 秒（与未装插件时一样长，不会额外多留）。
- 【保留 v4】盖层 window 暂空时走复用分支，不再整只重建后再置前。
- 【保留 v3】第三个抓取抽点仍是 2.0s 兜底，前两点 0.08s / 0.6s，节流 0.3s、二次刷新 60ms。
- 【偏移修正】CTBalanceFix 清节流写入 +0x80aa0 -> +0x809a0。
- 【关于页面显示 --】实测为 App 自身未绑定号码（顶部显示「设置手机号」）时的原生空态，
- 插件照原样显示，属正确行为；登录/绑定号码后即恢复真实数值。
- 话费修正：账单欠费时首页标签与金额显示红色「欠费金额」。
- 中国电信整页重构：首页换成清爽盖层，只留话费、流量语音与常用入口。
- - 话费账单：主卡大字显示，点按直达详细账单
- - 流量语音：双半卡并排，实时数据自动抓取
- - 常用入口：搜索、服务大厅、客服、充话费直达
- - 原版切换：右上角一键互切
-Filename: debs/com.custom.ctclient.donk_4.9.1.5-5_iphoneos-arm64e.deb
-Size: 368012
-MD5sum: 4bfcf303a9628217b985bf4b129df774
-SHA256: c39276bcc16bf2657c66695b85375b200aae1dba510e1c9b7a4ebc82ad73a5d7
 
 Package: com.dao.sileo
 Name: Sileo(RootHide)
@@ -217,21 +112,6 @@ Size: 238468
 MD5sum: 3154acc448d9fc78b3ecc21197ea8d1b
 SHA256: 0a0e6ecf94e2046bb2e91730c9757a58832b7fc2af1c03207a7e5d3bff8402dd
 
-Package: com.example.tweakdemo
-Name: TweakDemo
-Description: Theos 编译环境验证用示例插件
-Maintainer: example
-Author: example
-Section: Tweaks
-Depends: mobilesubstrate
-Architecture: iphoneos-arm64
-Version: 0.0.1
-Installed-Size: 88
-Filename: debs/com.example.tweakdemo_0.0.1_iphoneos-arm64.deb
-Size: 2324
-MD5sum: 05541a402d3b27fb9e871f9de557d85c
-SHA256: cbe244dbe5e9370fd2e28c82e9c8d46a6b243d663a1c22ba48518db07d0ea13c
-
 Package: com.huami.dyyy
 Name: DYYY
 Description: DYYY 3.0.3（参考插件修复版）：修复详情视频页「视频被抬高 + 底部一条黑块」——表格拉满屏高后把纵向滚动偏移吸附回屏高整数倍，画面归位、底部不再空出一条。
@@ -249,21 +129,6 @@ Filename: debs/com.huami.dyyy_4.0.0_iphoneos-arm.deb
 Size: 350144
 MD5sum: 9dd6778e13e0bb0dd96776a12391e4f7
 SHA256: c99dfd3a6b693f04124918cc0a3421695960ef386bfb8ba23965fa6da0435210
-
-Package: com.i27port.ios27anims
-Name: I27 Animation Port
-Version: 0.2.0
-Architecture: iphoneos-arm64
-Description: iOS 27 style motion port for rootless jailbreaks (widget morph, notification center roll, in-app menu, switcher).
-Maintainer: I27Port
-Author: I27Port
-Section: Tweaks
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Installed-Size: 628
-Filename: debs/com.i27port.ios27anims_0.2.0_iphoneos-arm64.deb
-Size: 45396
-MD5sum: f811e097268e1eed6963aa08902ee6d2
-SHA256: 1c053f5e3348ff0069d18e2f0f694c5a735731414a21e373e6ce987c873a3073
 
 Package: com.iosdump.appdata.downgradefix
 Name: AppData Downgrade Fix
@@ -314,36 +179,6 @@ Size: 219412
 MD5sum: 9fd525b35aa3ebc3acdc5e749fa82755
 SHA256: ae3901ea186eb998cf1cfa67a900ea47a0386b33f70c867ef5e4d1bf359cc178
 
-Package: com.jtisvn.animations
-Name: iOS 27 动画（Roothide）
-Description: 模拟 iOS 27 风格的系统转场动画
- 主要效果：App 打开/关闭时的“精灵”飞入动画、图标缩放与高斯模糊过渡、
- 上滑回主屏与后台卡片切换的弹性动效。
- 可调参数（偏好域 com.bazik1337.ios2627anims，可用 Filza 或偏好编辑器修改，作用按键名整理）：
- · Enabled —— 总开关，关闭后所有效果停止
- · Genie —— 精灵/变形网格（mesh）飞入动画
- · IconFlyIn —— 图标飞入缩放动效
- · Intensity —— 动画强度（数值越大形变越明显）
- · SlowFactor —— 动画慢放倍率（1 为原速，大于 1 变慢）
- · GestureBounce —— 手势结束时的回弹
- 本包为中文汉化重签版：插件本体不含界面文字，汉化内容为包信息与上述参数说明；
- dylib 已用 ldid 重新做 ad-hoc 签名（arm64 / arm64e 双架构）。
-Maintainer: bazik1337
-Author: bazik1337
-Section: Tweaks
-SileoDepiction: https://jtisvn.github.io/sileodepictions/iOS27Anima.json
-Depiction: http://jtisvn.github.io/depiction/iOS27Anima.html
-Icon: https://jtisvn.github.io/sectionIcons/iOS27Anima.png
-Depends: mobilesubstrate, firmware (>= 15.0)
-Architecture: iphoneos-arm64e
-Version: 1.4.7-1zh
-Installed-Size: 256
-Pre-Depends: rootless-compat(>= 0.9)
-Filename: debs/com.jtisvn.animations_1.4.7-1zh_iphoneos-arm64e.deb
-Size: 33216
-MD5sum: 76e49ae2f9c53cbae983da7d1c50834d
-SHA256: f37f2c450e9ab3a7bd696c39188dd1a96594ab778fa2559ede7c64526997c47d
-
 Package: com.lclrc.hammerit
 Name: Hammer It
 Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, com.opa334.ccsupport, com.opa334.libsandy, firmware (>= 14.0)
@@ -375,21 +210,6 @@ Filename: debs/com.piaosan.appcachefree_1.0.0_iphoneos-arm64e.deb
 Size: 76480
 MD5sum: 22dc4e6ed6a8f536b623d42c54783108
 SHA256: b6ef225b5da89e74049997f2741f9abd5c702ef3fb23af4b0f0d2452e01334e0
-
-Package: com.piaosan.dyadfix
-Name: DYAdFix
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Description: 抖音极速版广告播放器修复：广告关闭即拆播放器与渲染层、退到后台关闭广告模块、拆完回收内存，不结束进程。
-Depends: firmware (>= 15.0), preferenceloader
-Section: Tweaks
-Maintainer: 飘散的烟
-Author: 飘散的烟
-Installed-Size: 520
-Filename: debs/com.piaosan.dyadfix_1.0.0_iphoneos-arm64e.deb
-Size: 90600
-MD5sum: 5191a89f3eb67b68d88b6f4d244d9821
-SHA256: 35b66d8940238b2212f38944a4755065c23a42a25a53670c450ca59318907625
 
 Package: com.piaosandeyan.dnsfast
 Name: DNSFast
@@ -579,21 +399,6 @@ Filename: debs/eg.anubistweaks.translux_1.6_iphoneos-arm64e.deb
 Size: 2085472
 MD5sum: 5ad74bb686606ad17da19d2dcded5999
 SHA256: b550112e06f4d4284c05686e30d5ec56d972fdc17e7638863e2b2e8bf9570a1b
-
-Package: iya.banana.ios27animation
-Name: iOS27 Animation
-Description: 已公益
-Maintainer: 小菜
-Author: 小菜
-Section: Tweaks
-Depends: firmware (>= 15.0), firmware (<< 19.0), mobilesubstrate, preferenceloader
-Architecture: iphoneos-arm64e
-Version: 2.2-2
-Installed-Size: 2136
-Filename: debs/iya.banana.ios27animation_2.2-2_iphoneos-arm64e.deb
-Size: 539472
-MD5sum: 17467d08c1f13cf310334857a9e0fff2
-SHA256: d22af8e89f92c8b227fe7d7d0820d0244e0dee7ae0664ea497613add8dcd3cfa
 
 Package: local.qqallinone.control
 Section: Tweaks
