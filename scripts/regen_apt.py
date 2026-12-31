@@ -20,14 +20,14 @@ with gzip.GzipFile("Packages.gz", "wb", compresslevel=9, mtime=0) as f:
 def dg(p, a):
     h = hashlib.new(a); h.update(open(p, "rb").read()); return h.hexdigest()
 
-release = """Origin: SwapTune
+release = """Origin: 飘散的烟
 Label: 飘散的烟
 Suite: stable
-Version: 1.2
+Version: 1.3
 Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: 飘散的烟 · 插件源（SwapTune / Sileo / ActionBar Reborn / NewTerm3 / DYYY）
+Description: 飘散的烟 · 越狱插件源（Sileo / Zebra 添加 deb https://good4790.github.io/ ./）
 Date: %s
 MD5Sum:
  %s %d Packages
