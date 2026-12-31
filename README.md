@@ -25,10 +25,7 @@ GitHub Pages 用户站点，根目录即 flat APT 源。Sileo / Zebra 添加上�
 | [ActionBarReborn-RE](https://github.com/Good4790/ActionBarReborn-RE) | `netskao.actionbarreborns 1.1-2+fix1` | ActionBar Reborn 逆向 + 键盘 dock 修复 |
 | [CtCleaner](https://github.com/Good4790/CtCleaner) | `com.ct.cleaner / com.ct.probe` | CtCleaner 与探针 |
 | [CTClientDonk-fix](https://github.com/Good4790/CTClientDonk-fix) | `com.custom.ctclient.donk 4.9.1.5-5` | CT 客户端 |
-| [I27AnimationPort](https://github.com/Good4790/I27AnimationPort) | `com.i27port.ios27anims 0.2.0` | iOS27 动画移植 |
-| [iOS27AnimsReborn-zh](https://github.com/Good4790/iOS27AnimsReborn-zh) | `com.bazik1337.ios27animsreborn 1.0.0~beta2.2+cn8` | 动画汉化重构 |
 | [0SBMCacheFree](https://github.com/Good4790/0SBMCacheFree) | `com.0sbmcachefree.tweak 2.1.6` | 缓存清理 |
-| [CrackLock-fix](https://github.com/Good4790/CrackLock-fix) | `com.axs.cracklock 1.0.4-fix1-arm64e` | CrackLock 修复 |
 | [AppData-patch](https://github.com/Good4790/AppData-patch) | `com.iosdump.appdata 2.7.5.2 / .downgradefix` | AppData 降级修复 |
 | [HammerIt-fix](https://github.com/Good4790/HammerIt-fix) | `com.lclrc.hammerit 1.7.1+r1 / com.squidforce.hammerit.netopt` | HammerIt 及网络优化 |
 | [AppCacheFree](https://github.com/Good4790/AppCacheFree) | `com.piaosan.appcachefree 1.0.0` | App 缓存清理 |
@@ -39,8 +36,6 @@ GitHub Pages 用户站点，根目录即 flat APT 源。Sileo / Zebra 添加上�
 | [SileoArchIndicator](https://github.com/Good4790/SileoArchIndicator) | `com.zeng.sileo.archindicator 1.0.3` | Sileo 架构指示 |
 | [TransLux-zh](https://github.com/Good4790/TransLux-zh) | `eg.anubistweaks.translux 1.6` | TransLux 汉化 |
 | [QQAllInOne](https://github.com/Good4790/QQAllInOne) | `local.qqallinone.control 20.0` | QQ 全能控制 |
-| [TweakDemo](https://github.com/Good4790/TweakDemo) | `com.example.tweakdemo 0.0.1` | Theos 示例工程 |
-| [Repack-Binaries-zh](https://github.com/Good4790/Repack-Binaries-zh) | `7 个无源码项目` | 成品包归档（二进制 + 说明） |
 
 ## 维护
 
