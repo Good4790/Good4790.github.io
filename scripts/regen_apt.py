@@ -22,6 +22,7 @@ def dg(p, a):
 
 release = """Origin: 飘散的烟
 Label: 飘散的烟
+Icon: https://good4790.github.io/CydiaIcon.png
 Suite: stable
 Version: 1.3
 Codename: ios
