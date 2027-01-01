@@ -1,3 +1,12 @@
+Package: Safari自动翻译
+Version: 1.0.0
+Architecture: arm64e
+Description: 通过 Github管理 上传
+Filename: debs/Safari自动翻译_1.0.0_arm64e.deb
+Size: 92046
+MD5sum: 6a3b9b5105f37b38ecd90134e60408a9
+SHA256: 3ae796ac853de1d43c90059652ee61c0c0a0ea30288eb200c0b4172adbee111d
+
 Package: byg.iosios.net.jibocleaner
 Version: 1.5.3-2
 Section: 系统增强
