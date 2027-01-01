@@ -113,15 +113,6 @@ Size: 5366556
 MD5sum: 2c6bc0923cbbdf1c9e43cf27d798095a
 SHA256: 7d8c4631c3d300fd4d0180796be2ffe4bff0988b66853463ead019755daff86a
 
-Package: Safari自动翻译
-Version: 1.0.0
-Architecture: arm64e
-Description: 通过 Github管理 上传
-Filename: debs/Safari自动翻译_1.0.0_arm64e.deb
-Size: 92046
-MD5sum: 6a3b9b5105f37b38ecd90134e60408a9
-SHA256: 3ae796ac853de1d43c90059652ee61c0c0a0ea30288eb200c0b4172adbee111d
-
 Package: Sileo
 Version: 2.5.1-20
 Architecture: arm64e-v5
