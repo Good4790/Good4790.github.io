@@ -104,15 +104,6 @@ Size: 5366556
 MD5sum: 2c6bc0923cbbdf1c9e43cf27d798095a
 SHA256: 7d8c4631c3d300fd4d0180796be2ffe4bff0988b66853463ead019755daff86a
 
-Package: Sileo
-Version: 2.5.1-20
-Architecture: arm64e-v5
-Description: 通过 Github管理 上传
-Filename: debs/Sileo_2.5.1-20_arm64e-v5.deb
-Size: 4523176
-MD5sum: dfa9403bead64de3e885b37fd231de72
-SHA256: 6872f0132d67006a0875d1a6dd43655ed13848b5f5330c4f9ec9b784c96af87c
-
 Package: dev.pear.swaptune
 Version: 1.0.0
 Architecture: iphoneos-arm64e
