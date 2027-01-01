@@ -40,9 +40,9 @@ Depends: mobilesubstrate
 Maintainer: 飘散的烟
 Author: 飘散的烟
 Description: 中国电信 App 清理插件。登录完成即提前进首页、缩短广告读秒；
-  隐藏首页活动横幅、AI 助理卡与数字人楼层，余额卡与信息流上移补位消留白；
-  我的页隐藏服务足迹行、默认选中已订业务并左移补位、隐藏精选标签；
-  设置页剔除三条合规清单行；底栏隐藏星播客 Tab 并均分重排其余按钮。
+ 隐藏首页活动横幅、AI 助理卡与数字人楼层，余额卡与信息流上移补位消留白；
+ 我的页隐藏服务足迹行、默认选中已订业务并左移补位、隐藏精选标签；
+ 设置页剔除三条合规清单行；底栏隐藏星播客 Tab 并均分重排其余按钮。
 Filename: debs/CtCleaner中国电信优化_v10.0.deb
 Size: 54864
 MD5sum: 37d14e45fa45edce06b3e29ce984ad0e
@@ -178,23 +178,6 @@ Size: 15248
 MD5sum: 30f1deb1f3858f00d0158cd5703dfef4
 SHA256: 75aa30a1034c8db4a1f61fff4e3798256faca64480104e15dcdc20b13336d219
 
-Package: com.ct.cleaner
-Name: CtCleaner
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Section: Tweaks
-Depends: mobilesubstrate
-Maintainer: 飘散的烟
-Author: 飘散的烟
-Description: 中国电信 App 清理插件。登录完成即提前进首页、缩短广告读秒；
-  隐藏首页活动横幅、AI 助理卡与数字人楼层，余额卡与信息流上移补位消留白；
-  我的页隐藏服务足迹行、默认选中已订业务并左移补位、隐藏精选标签；
-  设置页剔除三条合规清单行；底栏隐藏星播客 Tab 并均分重排其余按钮。
-Filename: debs/com.ct.cleaner_1.0.0_iphoneos-arm64e.deb
-Size: 54864
-MD5sum: 37d14e45fa45edce06b3e29ce984ad0e
-SHA256: 63f0857967ecd1f3801cbc77bab8bc45ef9a12d70c5e67407e8430085becd11b
-
 Package: com.example.noticelisttweak
 Section: Tweaks
 Installed-Size: 929
@@ -222,7 +205,7 @@ Priority: optional
 Maintainer: huami
 Author: huami
 Icon: https://Mieing.Github.io/repo/file/TikTok.png
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64e
 Version: 4.0.0
 Installed-Size: 1220
 Filename: debs/com.huami.dyyy_4.0.0_iphoneos-arm.deb
@@ -262,36 +245,6 @@ Size: 1817940
 MD5sum: bde6c13c5f3266432c03c74d1d5faaf8
 SHA256: 7aee42420d2890207a8a08ae0390d444cd8def9cbeec21ad5daeae56f092f7b7
 
-Package: com.piaosan.appcachefree
-Name: AppCacheFree
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Description: 不结束进程的内存回落：只对开关打开的 App 生效，把 malloc 空闲页归还、触发一次内存警告、裁剪 NSURLCache 内存段，通常可让 phys_footprint 回落 20–35%。
-Depends: firmware (>= 15.0), preferenceloader
-Section: Tweaks
-Maintainer: 飘散的烟
-Author: 飘散的烟
-Installed-Size: 420
-Filename: debs/com.piaosan.appcachefree_1.0.0_iphoneos-arm64e.deb
-Size: 76480
-MD5sum: 22dc4e6ed6a8f536b623d42c54783108
-SHA256: b6ef225b5da89e74049997f2741f9abd5c702ef3fb23af4b0f0d2452e01334e0
-
-Package: com.piaosandeyan.dnsfast
-Name: DNSFast
-Version: 1.1.0
-Architecture: iphoneos-arm64e
-Description: 自动测试 9 组公共 DNS 的 TCP 握手延迟，联网时自动切到最快的一组，网络变化后重新检测；面板含总开关、实时运行状态与各服务器延迟。
-Depends: firmware (>= 15.0), preferenceloader
-Section: Networking
-Maintainer: piaosandeyan
-Author: 飘散的烟
-Installed-Size: 248
-Filename: debs/com.piaosandeyan.dnsfast_1.1.0_iphoneos-arm64e.deb
-Size: 91608
-MD5sum: 73e28c2969b0aa025749c13f0aabcd50
-SHA256: f2d5caceb44cd2ace8edd6dc9728e7e8e3df4bfec8bc46f6d229d83261348dab
-
 Package: com.piaosanyan.kugousvip
 Name: KuGou SVIP Unlock
 Description: Local SVIP state rewriter for Kugou Music iOS (recursive JSON patch, fixes nested vipinfo)
@@ -305,24 +258,6 @@ Filename: debs/com.piaosanyan.kugousvip_1.6.0_iphoneos-arm64e.deb
 Size: 20074
 MD5sum: a095b1b4cf42e45f76d1c1345ea4257a
 SHA256: 434cef721f063e5e5fc06ef738f27bd92ba7932b84ea22d63e7a256001c18f43
-
-Package: com.ps.baidutbad
-Name: BaiduTBad
-Version: 2.0.0
-Architecture: iphoneos-arm64e
-Section: Tweaks
-Depends: mobilesubstrate
-Maintainer: 飘散的烟
-Author: 飘散的烟
-Description: 百度贴吧去广告 + 界面精简（Loon 插件 Tieba_remove_ads 规则改写为 App 内网络层改写）
- 开屏与云端配置类广告、首页信息流广告、帖内广告、吧头/吧内推广一并清理；
- 底栏去掉「视频」Tab 并重排；「我的」页去掉创作中心胶囊与多余入口，
- 只留我的帖子/我的收藏/浏览历史（我的帖子沿用我的收藏的镂空图标）；
- 日志 /var/mobile/Library/Logs/BaiduTBad.log
-Filename: debs/com.ps.baidutbad_2.0.0_iphoneos-arm64e.deb
-Size: 112448
-MD5sum: 9f72b592fb92607dd4e7811c3f44981b
-SHA256: e9c6d154ea3709d65df3178ad0ad0f1c2969422696c1012c3577414c954162f2
 
 Package: com.ps.polyfills
 Name: Polyfills（简体中文汉化）
@@ -418,21 +353,6 @@ Size: 8048
 MD5sum: fb3264446b36800b483bde806d7e5ae0
 SHA256: 5e2a7e2bf983d0a323788bfeac11927a430c463f5d059c5068d44067816257c2
 
-Package: dev.pear.swaptune
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Description: 读写 iOS 的 memorystatus 与 swap 内核参数：能写的走 sysctl，写不动的直接改内核变量；越狱重启后由守护进程自动重新套用，并可给指定 App 提高内存优先级。
-Name: SwapTune
-Author: 飘散的烟
-Maintainer: 飘散的烟
-Section: Utilities
-Depends: firmware (>= 15.0), preferenceloader
-Installed-Size: 344
-Filename: debs/dev.pear.swaptune_1.0.0_iphoneos-arm64e.deb
-Size: 88786
-MD5sum: 4163d13e29a9878a1278b82ae692fb1b
-SHA256: 67a767a6c164fd245e24a4b85663187357b1c35872ce3e4dccb423cffdc12a90
-
 Package: eg.anubistweaks.translux
 Name: TransLux (Roothide)
 Description: Advanced translation integration for iOS with OCR support. Adds translation buttons to text selection menus across all apps. Includes Snapper 3 integration for image OCR and translation. Supports Google, Baidu, ModernMT, Microsoft translation engines and Youdao, Yandex OCR engines. Features customizable UI, app whitelist.
@@ -524,94 +444,3 @@ Filename: debs/org.coolstar.sileo_2.5.1-20_iphoneos-arm64e.deb
 Size: 4523176
 MD5sum: dfa9403bead64de3e885b37fd231de72
 SHA256: 6872f0132d67006a0875d1a6dd43655ed13848b5f5330c4f9ec9b784c96af87c
-
-Package: eg.anubistweaks.translux
-Name: TransLux (Roothide)
-Description: Advanced translation integration for iOS with OCR support. Adds translation buttons to text selection menus across all apps. Includes Snapper 3 integration for image OCR and translation. Supports Google, Baidu, ModernMT, Microsoft translation engines and Youdao, Yandex OCR engines. Features customizable UI, app whitelist.
-Maintainer: AnubisTweaks
-Author: AnubisTweaks
-Section: Tweaks
-SileoDepiction: https://jtisvn.github.io/sileodepictions/TransLux.json
-Depiction: http://jtisvn.github.io/depiction/TransLux.html
-Icon: https://jtisvn.github.io/sectionIcons/TransLux.png
-Depends: mobilesubstrate, firmware (>= 15.0), preferenceloader, com.opa334.altlist (>= 1.0.4)
-Architecture: iphoneos-arm64e
-Version: 1.6
-Pre-Depends: rootless-compat(>= 0.9)
-Filename: debs/translux_1.6翻译.deb
-Size: 2085472
-MD5sum: 5ad74bb686606ad17da19d2dcded5999
-SHA256: b550112e06f4d4284c05686e30d5ec56d972fdc17e7638863e2b2e8bf9570a1b
-
-Package: ws.hbang.newterm33
-Name: NewTerm 3 Beta汉化版
-Depends: firmware (>= 14.0), zsh | bash | fish, coreutils, ncurses, system-cmds
-Recommends: gettext-localizations, iterm2-shell-integration, zsh-autosuggestions, zsh-syntax-highlighting
-Conflicts: ws.hbang.newterm, ws.hbang.newterm2
-Replaces: ws.hbang.newterm, ws.hbang.newterm2
-Description: Powerful terminal app for iOS
-Maintainer: HASHBANG Productions <support@hbang.ws>
-Author: HASHBANG Productions <support@hbang.ws>
-Section: Tweaks
-Icon: https://img.chariz.cloud/icon/newterm-beta/icon@3x.png
-Depiction: https://chariz.com/get/newterm-beta
-Support: https://hashbang.productions/support/
-Tag: compatible_min::ios14.0
-Architecture: iphoneos-arm64e
-Version: 3.0.7
-Installed-Size: 25736
-Filename: debs/ws.hbang.newterm33_3.0.7_iphoneos-arm64e.deb
-Size: 5366556
-MD5sum: 2c6bc0923cbbdf1c9e43cf27d798095a
-SHA256: 7d8c4631c3d300fd4d0180796be2ffe4bff0988b66853463ead019755daff86a
-
-Package: com.zaka.jibocleaner
-Name: 清道夫
-Description: 全盘扫描清理工具（IPA/DEB/缓存/日志/孤儿容器/残留插件/dpkg缓存/重复文件），支持后台续扫
-Maintainer: 季伯腾
-Author: 季伯腾
-Section: Utilities
-Depends: firmware (>= 15.0)
-Architecture: iphoneos-arm64e
-Version: 1.7.0
-Installed-Size: 3976
-Filename: debs/清道夫-1.7.0-roothide.deb
-Size: 2915540
-MD5sum: 27a8c5f336fa4545c5d729070e591a04
-SHA256: c4ce175e448b14400e97c06c7e7e8e7fe7f21684ae5988980cf0509980767292
-
-Package: com.example.noticelisttweak
-Section: Tweaks
-Installed-Size: 929
-Maintainer: YUE
-Architecture: iphoneos-arm64e
-Version: 10.0.0
-Depends: mobilesubstrate, preferenceloader
-Pre-Depends: rootless-compat (>= 0.9)
-Description: Rootless notification-list, app-icon and banner dust effects for iOS 16; experimental device test.
-Name: 通知消散
-Author: YUE
-icon: https://huayuarc.github.io/icon/noticelisttweak.png
-Filename: debs/通知消散10.0.0-arm64e.deb
-Size: 238468
-MD5sum: 3154acc448d9fc78b3ecc21197ea8d1b
-SHA256: 0a0e6ecf94e2046bb2e91730c9757a58832b7fc2af1c03207a7e5d3bff8402dd
-
-Package: com.sahinkaa.blockappupdates
-Name: 阻止应用更新
-Description: 按应用单独阻止 App Store 更新（支持 rootless / roothide，iOS 15 及以上）。
-Maintainer: sahinkaa/ichitaso
-Author: sahinkaa • ichitaso
-Section: Tweaks
-Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate
-Depiction: https://cydia.ichitaso.com/depiction/blockappupdates.html
-SileoDepiction: https://cydia.ichitaso.com/depiction/blockappupdates.json
-Icon: https://raw.githubusercontent.com/ichitaso/file/refs/heads/main/images/BlockAppUpdates/icon%403x.png
-Homepage: https://github.com/sahinkaa/BlockAppUpdates
-Architecture: iphoneos-arm64e
-Version: 1.0.5
-Installed-Size: 692
-Filename: debs/阻止应用更新.deb
-Size: 93444
-MD5sum: a173288fbdb3d2c89d884cb3f6353dfd
-SHA256: e1305b5199d25ae65886730f4993a3653a3a7fb5a90a0d30c660d02828a87724
