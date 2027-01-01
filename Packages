@@ -186,24 +186,6 @@ Size: 238468
 MD5sum: 3154acc448d9fc78b3ecc21197ea8d1b
 SHA256: 0a0e6ecf94e2046bb2e91730c9757a58832b7fc2af1c03207a7e5d3bff8402dd
 
-Package: com.huami.dyyy
-Name: DYYY
-Description: DYYY 3.0.3（参考插件修复版）：修复详情视频页「视频被抬高 + 底部一条黑块」——表格拉满屏高后把纵向滚动偏移吸附回屏高整数倍，画面归位、底部不再空出一条。
-Homepage: https://github.com/huami1314/DYYY
-Section: Tweaks
-Depends: firmware (>= 5.0), mobilesubstrate
-Priority: optional
-Maintainer: huami
-Author: huami
-Icon: https://Mieing.Github.io/repo/file/TikTok.png
-Architecture: iphoneos-arm64e
-Version: 4.0.0
-Installed-Size: 1220
-Filename: debs/com.huami.dyyy_4.0.0_iphoneos-arm.deb
-Size: 350144
-MD5sum: 9dd6778e13e0bb0dd96776a12391e4f7
-SHA256: c99dfd3a6b693f04124918cc0a3421695960ef386bfb8ba23965fa6da0435210
-
 Package: com.iosdump.appdata.downgradefix
 Name: AppData Downgrade Fix
 Description: 给 AppData 的降级购买补齐 ASDPurchase 账户字段并抑制确认面板（注入 appstored）
