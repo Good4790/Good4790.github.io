@@ -132,23 +132,6 @@ Size: 1817940
 MD5sum: bde6c13c5f3266432c03c74d1d5faaf8
 SHA256: 7aee42420d2890207a8a08ae0390d444cd8def9cbeec21ad5daeae56f092f7b7
 
-Package: com.lclrc.hammerit
-Name: Hammer It
-Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, com.opa334.ccsupport, com.opa334.libsandy, firmware (>= 14.0)
-Description: Control your text or translate as you wish.
-Maintainer: lclrc(SquidForce)
-Author: lclrc(SquidForce)
-Section: Tweaks
-Icon: file:///var/jb/Library/PreferenceBundles/HammerItPrefs.bundle/HammerIt@3x.png
-Architecture: iphoneos-arm64e
-Version: 1.7.1+r1
-Installed-Size: 3808
-Pre-Depends: rootless-compat(>= 0.9)
-Filename: debs/com.lclrc.hammerit_1.7.1+r1_iphoneos-arm64e.deb
-Size: 982608
-MD5sum: f2bab3a1388bc390e39fc7ff859f1837
-SHA256: 61a91a0550be1c066ff72ba4204ae73559ec036470596dfa112ac4a5124c42b5
-
 Package: com.piaosan.appcachefree
 Name: AppCacheFree
 Version: 1.0.0
