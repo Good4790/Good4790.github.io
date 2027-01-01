@@ -162,23 +162,6 @@ Size: 1817940
 MD5sum: bde6c13c5f3266432c03c74d1d5faaf8
 SHA256: 7aee42420d2890207a8a08ae0390d444cd8def9cbeec21ad5daeae56f092f7b7
 
-Package: com.iyaway.swapmem
-Name: SwapMem
-Description: Swap/freezer settings and App protection for iOS 15-18, with optional automatic startup and panic protection.
-Maintainer: Banana
-Author: gavin & Banana
-Section: Tweaks
-Depends: firmware (>= 15.0), firmware (<< 19.0), preferenceloader, libkrw0 (>= 1.1.0), libkrw0-dopamine
-Conflicts: com.gavin.swapfix, com.iyaway.swapmem.test
-Replaces: com.iyaway.swapmem.test
-Architecture: iphoneos-arm64e
-Version: 1.2.2
-Installed-Size: 1475
-Filename: debs/com.iyaway.swapmem_1.2.2_iphoneos-arm64e.deb
-Size: 219412
-MD5sum: 9fd525b35aa3ebc3acdc5e749fa82755
-SHA256: ae3901ea186eb998cf1cfa67a900ea47a0386b33f70c867ef5e4d1bf359cc178
-
 Package: com.lclrc.hammerit
 Name: Hammer It
 Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, com.opa334.ccsupport, com.opa334.libsandy, firmware (>= 14.0)
@@ -477,4 +460,3 @@ Filename: debs/ws.hbang.newterm33_3.0.7_iphoneos-arm64e.deb
 Size: 5366556
 MD5sum: 2c6bc0923cbbdf1c9e43cf27d798095a
 SHA256: 7d8c4631c3d300fd4d0180796be2ffe4bff0988b66853463ead019755daff86a
-
