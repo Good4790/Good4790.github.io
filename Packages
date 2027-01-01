@@ -15,6 +15,22 @@ SHA256: b6ef225b5da89e74049997f2741f9abd5c702ef3fb23af4b0f0d2452e01334e0
 
 Package: com.ps.baidutbad
 Name: BaiduTBad
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Depends: mobilesubstrate
+Maintainer: 飘散的烟
+Author: 飘散的烟
+Description: 百度贴吧去广告（把 Loon 插件 Tieba_remove_ads 的 MITM 规则改写成 App 内的网络层改写）
+ 开屏与云端配置类广告、首页信息流广告、帖内广告、吧头/吧内推广，
+ 我的页面与侧边抽屉的推广入口一并精简；日志 /var/mobile/Library/Logs/BaiduTBad.log
+Filename: debs/BaiduTBad_1.0.0_RootHide.deb
+Size: 29196
+MD5sum: a48c9c09dcdac4ec4288b1bbe0f62628
+SHA256: 4a2b81554f3b7da8dd3e0382ea600f95925ed12365939ccde42f59ddeba02937
+
+Package: com.ps.baidutbad
+Name: BaiduTBad
 Version: 2.0.0
 Architecture: iphoneos-arm64e
 Section: Tweaks
