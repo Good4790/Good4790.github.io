@@ -165,9 +165,9 @@ Conflicts: com.axs.cr4shed, com.Axs.cr4shed
 Replaces: com.axs.cr4shed, com.Axs.cr4shed
 Provides: com.muirey03.cr4shed
 Filename: debs/com.Good4790_5.0.0_iphoneos-arm64e.deb
-Size: 244196
-MD5sum: f823d127cf7149d931be0dc36fc9819d
-SHA256: dfdb744fae867b2e29bb4d199711e53e563a1be2ac9264948df88c78938fbc75
+Size: 246408
+MD5sum: 0fecc4acba76f2dc08cfc15218ba97a7
+SHA256: da13862d62af4b5fce2d1369726df204f20d5d4a087997e5a95026a163b93ab6
 
 Package: com.example.noticelisttweak
 Section: Tweaks
