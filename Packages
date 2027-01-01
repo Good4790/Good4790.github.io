@@ -169,21 +169,6 @@ Size: 238468
 MD5sum: 3154acc448d9fc78b3ecc21197ea8d1b
 SHA256: 0a0e6ecf94e2046bb2e91730c9757a58832b7fc2af1c03207a7e5d3bff8402dd
 
-Package: com.iosdump.appdata.downgradefix
-Name: AppData Downgrade Fix
-Description: 给 AppData 的降级购买补齐 ASDPurchase 账户字段并抑制确认面板（注入 appstored）
-Maintainer: local
-Author: local
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate
-Architecture: iphoneos-arm64
-Version: 0.1
-Installed-Size: 88
-Filename: debs/com.iosdump.appdata.downgradefix_0.1_iphoneos-arm64.deb
-Size: 6046
-MD5sum: 21f5c648ce5aba43853752f4b1c4477d
-SHA256: ed81226f544d410b311d1f796bf5122d618318ef184585ebfcfd9c0ba669cf9a
-
 Package: com.iosdump.appdata
 Name: AppData
 Version: 2.7.5.2
