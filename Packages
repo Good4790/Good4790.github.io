@@ -249,21 +249,6 @@ Size: 93444
 MD5sum: a173288fbdb3d2c89d884cb3f6353dfd
 SHA256: e1305b5199d25ae65886730f4993a3653a3a7fb5a90a0d30c660d02828a87724
 
-Package: com.squidforce.hammerit.netopt
-Name: HammerIt Net Optimizer
-Description: 为 HammerIt 的内置翻译/OCR 请求做联网优化：超时收敛、失败重试、连接复用、可选代理。
-Maintainer: lclrc
-Author: lclrc
-Section: Tweaks
-Depends: mobilesubstrate, com.lclrc.hammerit (>= 1.7.0), firmware (>= 14.0)
-Architecture: iphoneos-arm64
-Version: 1.0.2
-Installed-Size: 112
-Filename: debs/com.squidforce.hammerit.netopt_1.0.2_iphoneos-arm64.deb
-Size: 9132
-MD5sum: abc53e7e27d88999bed4fb476cb3ebbb
-SHA256: b28347ce5b9f2f18203bb8cc4381d074def086916f8456e3b803d76e6b6e2422
-
 Package: com.zaka.jibocleaner
 Name: 清道夫
 Description: 全盘扫描清理工具（IPA/DEB/缓存/日志/孤儿容器/残留插件/dpkg缓存/重复文件），支持后台续扫
