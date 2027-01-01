@@ -50,6 +50,15 @@ Size: 580172
 MD5sum: d13aa3e9430a1475015ee704aeb03104
 SHA256: 53357c928e2e58c3e2da75a4569ed98d4f14c5c6140f07c35c6aa8b40f4738fc
 
+Package: QQ彩虹糖
+Version: 20.0
+Architecture: arm64e
+Description: 通过 Github管理 上传
+Filename: debs/QQ彩虹糖_20.0_arm64e.deb
+Size: 1524388
+MD5sum: 4a9b3aa6f07a41df0281d2caf5a5429a
+SHA256: 05ca7ef8127a3ea6570889e08a773d1822253451318e24b660da75f8ccb84e16
+
 Package: Safari自动翻译
 Version: 1.0.0
 Architecture: arm64e
