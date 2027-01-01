@@ -119,23 +119,6 @@ Size: 88786
 MD5sum: 4163d13e29a9878a1278b82ae692fb1b
 SHA256: 67a767a6c164fd245e24a4b85663187357b1c35872ce3e4dccb423cffdc12a90
 
-Package: byg.iosios.net.jibocleaner
-Version: 1.5.3-2
-Section: 系统增强
-Maintainer: 搬运工
-Depends: firmware (>= 15.0)
-Architecture: iphoneos-arm64e
-Installed-Size: 3704
-Name: 垃圾清道夫
-Author: 季伯腾
-Sponsor: 搬运工
-Icon: https://chinesebuilding.club/pic/cydia.png
-Description: 全盘扫描清理工具（IPA/DEB/缓存/日志/孤儿容器/残留插件/dpkg缓存/重复文件），支持后台续扫！安装后插件图标在桌面，并不一定每个人都能扫描出那么多垃圾，因机而异。删除之后数据会先在回收站，可以确认没问题后再彻底删除！数据无价，可以先试试！
-Filename: debs/byg.iosios.net.jibocleaner_1.5.3-2_iphoneos-arm64e.deb
-Size: 2822096
-MD5sum: ba14ed5b59cd5e137b57223adc4fad56
-SHA256: b9caaff628ddb5a3c77a594592d2e6468444245028706f20217c57452b2ff688
-
 Package: cn.zqbb.hello.memorystatus
 Description: Set memorystatus to avoid being killed by the system
 Maintainer: zqbb
