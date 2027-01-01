@@ -542,6 +542,24 @@ Size: 4523176
 MD5sum: dfa9403bead64de3e885b37fd231de72
 SHA256: 6872f0132d67006a0875d1a6dd43655ed13848b5f5330c4f9ec9b784c96af87c
 
+Package: eg.anubistweaks.translux
+Name: TransLux (Roothide)
+Description: Advanced translation integration for iOS with OCR support. Adds translation buttons to text selection menus across all apps. Includes Snapper 3 integration for image OCR and translation. Supports Google, Baidu, ModernMT, Microsoft translation engines and Youdao, Yandex OCR engines. Features customizable UI, app whitelist.
+Maintainer: AnubisTweaks
+Author: AnubisTweaks
+Section: Tweaks
+SileoDepiction: https://jtisvn.github.io/sileodepictions/TransLux.json
+Depiction: http://jtisvn.github.io/depiction/TransLux.html
+Icon: https://jtisvn.github.io/sectionIcons/TransLux.png
+Depends: mobilesubstrate, firmware (>= 15.0), preferenceloader, com.opa334.altlist (>= 1.0.4)
+Architecture: iphoneos-arm64e
+Version: 1.6
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/translux_1.6翻译.deb
+Size: 2085472
+MD5sum: 5ad74bb686606ad17da19d2dcded5999
+SHA256: b550112e06f4d4284c05686e30d5ec56d972fdc17e7638863e2b2e8bf9570a1b
+
 Package: ws.hbang.newterm33
 Name: NewTerm 3 Beta汉化版
 Depends: firmware (>= 14.0), zsh | bash | fish, coreutils, ncurses, system-cmds
