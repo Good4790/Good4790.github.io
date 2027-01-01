@@ -40,9 +40,9 @@ Depends: mobilesubstrate
 Maintainer: 飘散的烟
 Author: 飘散的烟
 Description: 中国电信 App 清理插件。登录完成即提前进首页、缩短广告读秒；
- 隐藏首页活动横幅、AI 助理卡与数字人楼层，余额卡与信息流上移补位消留白；
- 我的页隐藏服务足迹行、默认选中已订业务并左移补位、隐藏精选标签；
- 设置页剔除三条合规清单行；底栏隐藏星播客 Tab 并均分重排其余按钮。
+  隐藏首页活动横幅、AI 助理卡与数字人楼层，余额卡与信息流上移补位消留白；
+  我的页隐藏服务足迹行、默认选中已订业务并左移补位、隐藏精选标签；
+  设置页剔除三条合规清单行；底栏隐藏星播客 Tab 并均分重排其余按钮。
 Filename: debs/CtCleaner中国电信优化_v10.0.deb
 Size: 54864
 MD5sum: 37d14e45fa45edce06b3e29ce984ad0e
@@ -151,6 +151,23 @@ Filename: debs/com.0sbmcachefree.tweak_2.1.6_iphoneos-arm64e.deb
 Size: 15248
 MD5sum: 30f1deb1f3858f00d0158cd5703dfef4
 SHA256: 75aa30a1034c8db4a1f61fff4e3798256faca64480104e15dcdc20b13336d219
+
+Package: com.Good4790.cr4shed
+Name: Cr4shed 崩溃报告
+Version: 5.0.0
+Architecture: iphoneos-arm64e
+Description: 崩溃日志记录与智能分析工具（RootHide 适配）。自动生成中文分析结论与可疑模块定位，支持报告备注持久保存、崩溃横幅通知直达详情、全界面汉化、报告行与左滑按钮统一圆角。
+Maintainer: Good4790
+Author: Muirey03
+Section: Tweaks
+Depends: ellekit, firmware (>= 15.0)
+Conflicts: com.axs.cr4shed, com.Axs.cr4shed
+Replaces: com.axs.cr4shed, com.Axs.cr4shed
+Provides: com.muirey03.cr4shed
+Filename: debs/com.Good4790_5.0.0_iphoneos-arm64e.deb
+Size: 244396
+MD5sum: 88512e5e13563c230be826cf2c80cddf
+SHA256: d5145018089e690409d45b3fd8fc0e3e6e370ea37664768d27632eea5a338016
 
 Package: com.example.noticelisttweak
 Section: Tweaks
@@ -348,3 +365,4 @@ Filename: debs/org.coolstar.sileo_2.5.1-20_iphoneos-arm64e.deb
 Size: 4523176
 MD5sum: dfa9403bead64de3e885b37fd231de72
 SHA256: 6872f0132d67006a0875d1a6dd43655ed13848b5f5330c4f9ec9b784c96af87c
+
