@@ -65,21 +65,6 @@ Size: 54864
 MD5sum: 37d14e45fa45edce06b3e29ce984ad0e
 SHA256: 63f0857967ecd1f3801cbc77bab8bc45ef9a12d70c5e67407e8430085becd11b
 
-Package: com.ct.probe
-Name: CtProbe
-Section: Tweaks
-Depends: mobilesubstrate
-Maintainer: SaandanYan
-Author: SaandanYan
-Description: Theos-built loader probe for CtClient diagnosis.
-Architecture: iphoneos-arm64
-Version: 1.0.0-1+debug
-Installed-Size: 88
-Filename: debs/com.ct.probe_1.0.0-1+debug_iphoneos-arm64.deb
-Size: 2948
-MD5sum: 42b8ad0ce89aaa144b7a3a529b1bcdb2
-SHA256: b83a68960fcdd0f5ae9969605d819cf2b56c30f8b1cf99c31a22014e20ef60d7
-
 Package: com.example.noticelisttweak
 Section: Tweaks
 Installed-Size: 929
