@@ -517,6 +517,23 @@ Size: 2915540
 MD5sum: 27a8c5f336fa4545c5d729070e591a04
 SHA256: c4ce175e448b14400e97c06c7e7e8e7fe7f21684ae5988980cf0509980767292
 
+Package: com.example.noticelisttweak
+Section: Tweaks
+Installed-Size: 929
+Maintainer: YUE
+Architecture: iphoneos-arm64e
+Version: 10.0.0
+Depends: mobilesubstrate, preferenceloader
+Pre-Depends: rootless-compat (>= 0.9)
+Description: Rootless notification-list, app-icon and banner dust effects for iOS 16; experimental device test.
+Name: 通知消散
+Author: YUE
+icon: https://huayuarc.github.io/icon/noticelisttweak.png
+Filename: debs/通知消散10.0.0-arm64e.deb
+Size: 238468
+MD5sum: 3154acc448d9fc78b3ecc21197ea8d1b
+SHA256: 0a0e6ecf94e2046bb2e91730c9757a58832b7fc2af1c03207a7e5d3bff8402dd
+
 Package: com.sahinkaa.blockappupdates
 Name: 阻止应用更新
 Description: 按应用单独阻止 App Store 更新（支持 rootless / roothide，iOS 15 及以上）。
