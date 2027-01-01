@@ -7,10 +7,10 @@ Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: 飘散的烟 · 越狱插件源（Sileo / Zebra 添加 deb https://good4790.github.io/ ./）
-Date: Fri, 01 Jan 2027 04:41:13 +0000
+Date: Fri, 01 Jan 2027 04:41:23 +0000
 MD5Sum:
- 40b081e5756e73e8403a0f6d1115fc3a 27218 Packages
- 659b6986c0744684d84e9c6d01056350 9074 Packages.gz
+ 0ab91d3d68e2754ad3ce4cb9d4b1e6a3 26943 Packages
+ c0037197beb6fc7b4dc1a79c07d379a7 9032 Packages.gz
 SHA256:
- c696503433e4fc28572ca1992a69fc3a7fdf21b0042957acb87a7273e0750a7f 27218 Packages
- 69b1a60c089205be97142287109c05829122e79318d293039a4e9c463f2315f1 9074 Packages.gz
+ 225c3c1a323618970affbee838351dea99248c4aeaf0d1794744dbdbe19fe194 26943 Packages
+ ea2537f07164bdca3c860f01b546779cf043273f97e7ff324b055fb68fdfc7bd 9032 Packages.gz

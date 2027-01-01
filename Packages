@@ -82,15 +82,6 @@ Size: 580172
 MD5sum: d13aa3e9430a1475015ee704aeb03104
 SHA256: 53357c928e2e58c3e2da75a4569ed98d4f14c5c6140f07c35c6aa8b40f4738fc
 
-Package: KuGouSVip
-Version: 1.6.0
-Architecture: rootless
-Description: 通过 Github管理 上传
-Filename: debs/KuGouSVip_1.6.0_rootless_arm64e.deb
-Size: 20074
-MD5sum: a095b1b4cf42e45f76d1c1345ea4257a
-SHA256: 434cef721f063e5e5fc06ef738f27bd92ba7932b84ea22d63e7a256001c18f43
-
 Package: ws.hbang.newterm33
 Name: NewTerm 3 Beta汉化版
 Depends: firmware (>= 14.0), zsh | bash | fish, coreutils, ncurses, system-cmds
