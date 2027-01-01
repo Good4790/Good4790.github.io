@@ -336,20 +336,20 @@ SHA256: 05ca7ef8127a3ea6570889e08a773d1822253451318e24b660da75f8ccb84e16
 
 Package: netskao.actionbarreborns
 Name: ActionBar Reborn (Dock Fix)
-Version: 1.1-2+fix2
+Version: 1.1-2+fix3
 Architecture: iphoneos-arm64e
 Section: Netskao-Tweaks
 Depends: firmware (>= 15.0), ellekit (>= 1.2)
-Installed-Size: 1000
+Installed-Size: 904
 Maintainer: Good4790 <good4790@users.noreply.github.com>
 Author: Netskao (original), Good4790 (dock fix / roothide port)
-Description: 键盘底部显示 [撤销] [选择] [粘贴]（及复制/重做/剪切）。已重打包为 RootHide/Dopamine-Roothide + ElleKit 1.2-3 可直接安装的架构，并修复“键盘弹出时底部按钮随机不显示”：新增 ABRDockFix 层，在 UIKeyboardDockView 上屏/布局时按“插件是否真的挂上按钮”判定并补齐，不再只依赖一次 setRightDockItem:。
+Description: 键盘底部显示 [撤销] [选择] [粘贴]（及复制/重做/剪切）。RootHide/Dopamine-Roothide + ElleKit 1.2-3 适配版，修复“键盘弹出时底部按钮随机不显示”。fix3 修掉 fix2 在 Spotlight 等进程加载即崩的问题（构造函数不再调用 Foundation、修复层只出 arm64 slice）。
 Homepage: https://github.com/Good4790/ActionBarReborn-RE
 Icon: https://good4790.github.io/CydiaIcon.png
-Filename: debs/netskao.actionbarreborns_1.1-2+fix2_iphoneos-arm64e.deb
-Size: 174232
-MD5sum: 10b4a0069d2dbd6e8b55cb84c6c6689f
-SHA256: 738ccc848b789d41150878fbcb93ecef135b474c4ffeba4cf90e26ab94efbd86
+Filename: debs/netskao.actionbarreborns_1.1-2+fix3_iphoneos-arm64e.deb
+Size: 169436
+MD5sum: 395ec0166f74e355aff1ae09c62d6a57
+SHA256: bd82cf4ad00070f1a2fe84f5ae9eaff294ebe3e54bfb87f3d16caa7c86090a8e
 
 Package: org.coolstar.sileo
 Name: Sileo
