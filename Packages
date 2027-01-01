@@ -416,3 +416,22 @@ Filename: debs/ws.hbang.newterm33_3.0.7_iphoneos-arm64e.deb
 Size: 5366556
 MD5sum: 2c6bc0923cbbdf1c9e43cf27d798095a
 SHA256: 7d8c4631c3d300fd4d0180796be2ffe4bff0988b66853463ead019755daff86a
+
+Package: com.sahinkaa.blockappupdates
+Name: 阻止应用更新
+Description: 按应用单独阻止 App Store 更新（支持 rootless / roothide，iOS 15 及以上）。
+Maintainer: sahinkaa/ichitaso
+Author: sahinkaa • ichitaso
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate
+Depiction: https://cydia.ichitaso.com/depiction/blockappupdates.html
+SileoDepiction: https://cydia.ichitaso.com/depiction/blockappupdates.json
+Icon: https://raw.githubusercontent.com/ichitaso/file/refs/heads/main/images/BlockAppUpdates/icon%403x.png
+Homepage: https://github.com/sahinkaa/BlockAppUpdates
+Architecture: iphoneos-arm64e
+Version: 1.0.5
+Installed-Size: 692
+Filename: debs/阻止应用更新.deb
+Size: 93444
+MD5sum: a173288fbdb3d2c89d884cb3f6353dfd
+SHA256: e1305b5199d25ae65886730f4993a3653a3a7fb5a90a0d30c660d02828a87724
