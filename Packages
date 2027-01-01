@@ -1,3 +1,18 @@
+Package: com.piaosan.appcachefree
+Name: AppCacheFree
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Description: 不结束进程的内存回落：只对开关打开的 App 生效，把 malloc 空闲页归还、触发一次内存警告、裁剪 NSURLCache 内存段，通常可让 phys_footprint 回落 20–35%。
+Depends: firmware (>= 15.0), preferenceloader
+Section: Tweaks
+Maintainer: 飘散的烟
+Author: 飘散的烟
+Installed-Size: 420
+Filename: debs/AppCacheFree_1.0.0_arm64e.deb
+Size: 76480
+MD5sum: 22dc4e6ed6a8f536b623d42c54783108
+SHA256: b6ef225b5da89e74049997f2741f9abd5c702ef3fb23af4b0f0d2452e01334e0
+
 Package: com.ps.baidutbad
 Name: BaiduTBad
 Version: 2.0.0
