@@ -321,6 +321,24 @@ Size: 2085472
 MD5sum: 5ad74bb686606ad17da19d2dcded5999
 SHA256: b550112e06f4d4284c05686e30d5ec56d972fdc17e7638863e2b2e8bf9570a1b
 
+Package: com.bazik1337.ios27animsreborn
+Name: iOS27 Animations汉化增强版
+Description: iOS 27 风格交互动效增强版：应用打开/关闭的 Genie 精灵动画、通知中心图标飞入动画等。本版针对流畅度做了内核级优化（特效锁定 120fps 满帧输出、网格细分降至 3 级以降低 GPU 曲面细分开销），界面已完整汉化、去除页内大标题与名字版本注解、移除「关于」页面，版本 1.0.0 终极版。
+Maintainer: bazik1337 <https://t.me/bazik1337>
+Author: bazik1337 <https://t.me/bazik1337>
+Homepage: https://t.me/ba31k_tweaks
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Tag: purpose::extension
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 543
+Filename: debs/iOS27Animations汉化增强版_1.0.0_120Hz_网格优化.deb
+Size: 79514
+MD5sum: 560904477b8bf16571cd0da9529a61cd
+SHA256: 851ecbb9c8bff8550a3f27446cc3c4f1448e13112ff6a3d123ee50d230455ef9
+
 Package: local.qqallinone.control
 Section: Tweaks
 Maintainer: Hao
