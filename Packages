@@ -81,6 +81,28 @@ Size: 580172
 MD5sum: d13aa3e9430a1475015ee704aeb03104
 SHA256: 53357c928e2e58c3e2da75a4569ed98d4f14c5c6140f07c35c6aa8b40f4738fc
 
+Package: ws.hbang.newterm33
+Name: NewTerm 3 Beta汉化版
+Depends: firmware (>= 14.0), zsh | bash | fish, coreutils, ncurses, system-cmds
+Recommends: gettext-localizations, iterm2-shell-integration, zsh-autosuggestions, zsh-syntax-highlighting
+Conflicts: ws.hbang.newterm, ws.hbang.newterm2
+Replaces: ws.hbang.newterm, ws.hbang.newterm2
+Description: Powerful terminal app for iOS
+Maintainer: HASHBANG Productions <support@hbang.ws>
+Author: HASHBANG Productions <support@hbang.ws>
+Section: Tweaks
+Icon: https://img.chariz.cloud/icon/newterm-beta/icon@3x.png
+Depiction: https://chariz.com/get/newterm-beta
+Support: https://hashbang.productions/support/
+Tag: compatible_min::ios14.0
+Architecture: iphoneos-arm64e
+Version: 3.0.7
+Installed-Size: 25736
+Filename: debs/NewTerm3_3.0.7_arm64e.deb
+Size: 5366556
+MD5sum: 2c6bc0923cbbdf1c9e43cf27d798095a
+SHA256: 7d8c4631c3d300fd4d0180796be2ffe4bff0988b66853463ead019755daff86a
+
 Package: QQ彩虹糖
 Version: 20.0
 Architecture: arm64e
