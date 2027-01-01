@@ -15,21 +15,28 @@ SHA256: b6ef225b5da89e74049997f2741f9abd5c702ef3fb23af4b0f0d2452e01334e0
 
 Package: com.ps.baidutbad
 Name: BaiduTBad
-Version: 2.0.0
+Version: 2.0.1
 Architecture: iphoneos-arm64e
 Section: Tweaks
-Depends: mobilesubstrate
+Depends: ellekit | mobilesubstrate, firmware (>= 15.0)
 Maintainer: 飘散的烟
 Author: 飘散的烟
-Description: 百度贴吧去广告 + 界面精简（Loon 插件 Tieba_remove_ads 规则改写为 App 内网络层改写）
- 开屏与云端配置类广告、首页信息流广告、帖内广告、吧头/吧内推广一并清理；
- 底栏去掉「视频」Tab 并重排；「我的」页去掉创作中心胶囊与多余入口，
- 只留我的帖子/我的收藏/浏览历史（我的帖子沿用我的收藏的镂空图标）；
- 日志 /var/mobile/Library/Logs/BaiduTBad.log
-Filename: debs/BaiduTBad_2.0.0_RootHide.deb
-Size: 112448
-MD5sum: 9f72b592fb92607dd4e7811c3f44981b
-SHA256: e9c6d154ea3709d65df3178ad0ad0f1c2969422696c1012c3577414c954162f2
+Description: 百度贴吧 12.0.3 去广告 + 界面精简（RootHide / ElleKit）
+ 适配 Dopamine RootHide（roothide，/var/jb）+ ElleKit 1.2-3；纯 runtime swizzle，
+ 不链接 mobilesubstrate 符号，与 ElleKit 的注入器兼容。
+ 网络层：Loon 插件 Tieba_remove_ads 的三类规则（JSON 改写 / 本地应答 / protobuf 线格式删字段）
+ 改为进程内 NSURLProtocol，清理开屏、云端配置、首页信息流、帖内、吧头与吧内推广广告。
+ 界面：底栏去掉「频道」并重排、红点跟随图标；「我的」页整页原生重建（保留头像卡、
+ 关注/粉丝/吧 与扫一扫、设置）；全 App 各级页面右滑返回（走宿主系统手势）。
+ 设置：广告设置里的「超级会员去广告」变成可开可关的真开关（关掉即放行广告请求），
+ 「程序化广告屏蔽」置为开启，均不再弹「立即开通」。
+ 消息页：屏蔽「贴吧活动君」与「通知权限」引导，并从数据层关闭该行，不留空白。
+ 日志：默认关闭；需要排障时在 /var/mobile/Library/Preferences/com.ps.baidutbad.plist
+ 里加 LogAll=YES，日志写到 App 容器 tmp/BaiduTBad.log。
+Filename: debs/BaiduTBad_2.0.1_RootHide.deb
+Size: 114424
+MD5sum: 765e0bd5d9be069dbc788ae0bfba64b6
+SHA256: e27ea54ff280ebb2b3116cbcf98126bdb71c23669c113e1cca3997b1e4e9fbd6
 
 Package: com.ct.cleaner
 Name: CtCleaner

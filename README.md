@@ -21,7 +21,7 @@ GitHub Pages 用户站点，根目录即 flat APT 源。Sileo / Zebra 添加上�
 | [ActionBarReborn-RE](https://github.com/Good4790/ActionBarReborn-RE) | `netskao.actionbarreborns 1.1-2+fix3` | ActionBar Reborn 逆向 + 键盘 dock 修复（Dopamine-Roothide/ElleKit 适配） |
 | [AppCacheFree](https://github.com/Good4790/AppCacheFree) | `com.piaosan.appcachefree 1.0.0` | App 缓存清理 |
 | [AppData-patch](https://github.com/Good4790/AppData-patch) | `com.iosdump.appdata.downgradefix 0.1` / `com.iosdump.appdata 2.7.5.2` | AppData 降级修复 |
-| [BaiduTBad](https://github.com/Good4790/BaiduTBad) | `com.ps.baidutbad 2.0.0` | 百度贴吧去广告加固 |
+| [BaiduTBad](https://github.com/Good4790/BaiduTBad) | `com.ps.baidutbad 2.0.1` | 百度贴吧去广告 + 界面精简（RootHide/ElleKit） |
 | [CtCleaner](https://github.com/Good4790/CtCleaner) | `com.ct.cleaner 1.0.0` / `com.ct.probe 1.0.0-1+debug` | CtCleaner 与探针 |
 | [DNSFast](https://github.com/Good4790/DNSFast) | `com.piaosandeyan.dnsfast 1.1.0` | DNS 优选 |
 | [DYYY](https://github.com/Good4790/DYYY) | `com.huami.dyyy 4.0.0` | 抖音增强（底部黑块/全屏/灰条系列修复） |
