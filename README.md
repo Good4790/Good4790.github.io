@@ -18,7 +18,7 @@ GitHub Pages 用户站点，根目录即 flat APT 源。Sileo / Zebra 添加上�
 | 仓库 | 对应包 | 说明 |
 | --- | --- | --- |
 | [0SBMCacheFree](https://github.com/Good4790/0SBMCacheFree) | `com.0sbmcachefree.tweak 2.1.6` | 缓存清理 |
-| [ActionBarReborn-RE](https://github.com/Good4790/ActionBarReborn-RE) | `netskao.actionbarreborns 1.1-2+fix1` | ActionBar Reborn 逆向 + 键盘 dock 修复 |
+| [ActionBarReborn-RE](https://github.com/Good4790/ActionBarReborn-RE) | `netskao.actionbarreborns 1.1-2+fix2` | ActionBar Reborn 逆向 + 键盘 dock 修复（Dopamine-Roothide/ElleKit 适配） |
 | [AppCacheFree](https://github.com/Good4790/AppCacheFree) | `com.piaosan.appcachefree 1.0.0` | App 缓存清理 |
 | [AppData-patch](https://github.com/Good4790/AppData-patch) | `com.iosdump.appdata.downgradefix 0.1` / `com.iosdump.appdata 2.7.5.2` | AppData 降级修复 |
 | [BaiduTBad](https://github.com/Good4790/BaiduTBad) | `com.ps.baidutbad 2.0.0` | 百度贴吧去广告加固 |
