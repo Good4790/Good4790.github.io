@@ -215,25 +215,6 @@ Size: 20074
 MD5sum: a095b1b4cf42e45f76d1c1345ea4257a
 SHA256: 434cef721f063e5e5fc06ef738f27bd92ba7932b84ea22d63e7a256001c18f43
 
-Package: com.ps.polyfills
-Name: Polyfills（简体中文汉化）
-Description: 向 iOS WebView 注入 JavaScript polyfill。
- 本包为 2.37.0-ios16.2 的简体中文汉化重打包版本：设置页界面、开关与各项说明均已汉化。保留原版 iOS 16.x 重打包修复（GitHub 页面排版塌陷：把 Media Queries 4 的区间语法改写为 min-/max- 形式，覆盖 @media 与 @container 的 `or` 列表），区间改写改为单次带缓存的遍历、滚动时延后执行并按样式表 URL 缓存，同时移除了对 com.ps.customsecheaders 的硬依赖。
-Maintainer: PoomSmart
-Author: PoomSmart
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader, com.ps.polyfillsregexp (>= 1.3.1)
-Suggests: com.ps.customsecheaders
-Depiction: https://poomsmart.github.io/repo/depictions/polyfills.html
-SileoDepiction: https://poomsmart.github.io/repo/sileodepictions/polyfills.json
-Architecture: iphoneos-arm64
-Version: 2.37.0-ios16.2-zh2
-Installed-Size: 2228
-Filename: debs/com.ps.polyfills_2.37.0-ios16.2-zh2_iphoneos-arm64.deb
-Size: 319668
-MD5sum: f749ab03880694d252a3eea2331c48e3
-SHA256: 11f64a8036930679ec5db4bdf1eb7319e3c86ab5fdacd2e42eed887656f0a3ee
-
 Package: com.sahinkaa.blockappupdates
 Name: 阻止应用更新
 Description: 按应用单独阻止 App Store 更新（支持 rootless / roothide，iOS 15 及以上）。
