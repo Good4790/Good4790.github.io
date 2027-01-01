@@ -47,6 +47,23 @@ Size: 112448
 MD5sum: 9f72b592fb92607dd4e7811c3f44981b
 SHA256: e9c6d154ea3709d65df3178ad0ad0f1c2969422696c1012c3577414c954162f2
 
+Package: com.ct.cleaner
+Name: CtCleaner
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Depends: mobilesubstrate
+Maintainer: 飘散的烟
+Author: 飘散的烟
+Description: 中国电信 App 清理插件。登录完成即提前进首页、缩短广告读秒；
+  隐藏首页活动横幅、AI 助理卡与数字人楼层，余额卡与信息流上移补位消留白；
+  我的页隐藏服务足迹行、默认选中已订业务并左移补位、隐藏精选标签；
+  设置页剔除三条合规清单行；底栏隐藏星播客 Tab 并均分重排其余按钮。
+Filename: debs/CtCleaner中国电信优化_v10.0.deb
+Size: 54864
+MD5sum: 37d14e45fa45edce06b3e29ce984ad0e
+SHA256: 63f0857967ecd1f3801cbc77bab8bc45ef9a12d70c5e67407e8430085becd11b
+
 Package: com.piaosandeyan.dnsfast
 Name: DNSFast
 Version: 1.1.0
