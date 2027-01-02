@@ -317,6 +317,24 @@ Size: 2085472
 MD5sum: 5ad74bb686606ad17da19d2dcded5999
 SHA256: b550112e06f4d4284c05686e30d5ec56d972fdc17e7638863e2b2e8bf9570a1b
 
+Package: com.bazik1337.ios27animsreborn
+Name: iOS27 Animations汉化增强版
+Version: 1.0.0-2
+Architecture: iphoneos-arm64e
+Description: iOS 27 风格交互动效（应用打开/关闭 Genie 精灵动画、通知中心图标飞入）隐根(RootHide)修复版。补齐引擎在隐根上因类延迟加载/方法签名变更而漏挂的全部钩子，并把补钩结果写入诊断日志。
+Maintainer: 飘散的烟 <https://good4790.github.io/>
+Author: bazik1337
+Homepage: https://t.me/ba31k_tweaks
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Tag: purpose::extension
+Installed-Size: 692
+Filename: debs/iOS27Animations_1.0.0-2_RootHide.deb
+Size: 85060
+MD5sum: e75ae1f74e5222e899d0e4e5feff6953
+SHA256: 58886349bdf9843cc979e42dd8508193a522bacc7f9a0048d4ea6a83b3658aad
+
 Package: local.qqallinone.control
 Section: Tweaks
 Maintainer: Hao

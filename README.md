@@ -6,7 +6,7 @@ deb https://good4790.github.io/ ./
 
 GitHub Pages 用户站点，根目录即 flat APT 源。Sileo / Zebra 添加上面那一行即可；完整包列表见站点首页或 `Packages`。
 
-- 包总数：28（每个工作项目只保留**最终版**；已从仓库删掉的包不再索引）
+- 包总数：22（每个工作项目只保留**最终版**；已从仓库删掉的包不再索引）
 - 索引：`Packages` / `Packages.gz` / `Release`（Size、MD5、SHA256 全自动）
 - 已下架的包：其 deb 已从 `debs/` 删除，索引与首页同步剔除；对应源码仓库保留不动
 
@@ -26,6 +26,7 @@ GitHub Pages 用户站点，根目录即 flat APT 源。Sileo / Zebra 添加上�
 | [DNSFast](https://github.com/Good4790/DNSFast) | `com.piaosandeyan.dnsfast 1.1.0` | DNS 优选 |
 | [DYYY](https://github.com/Good4790/DYYY) | `com.huami.dyyy 4.0.0` | 抖音增强（底部黑块/全屏/灰条系列修复） |
 | [HammerIt-fix](https://github.com/Good4790/HammerIt-fix) | `com.lclrc.hammerit 1.7.1+r1` / `com.squidforce.hammerit.netopt 1.0.2` | HammerIt 及网络优化 |
+| [iOS27Anims-RootHide](https://github.com/Good4790/iOS27Anims-RootHide) | `com.bazik1337.ios27animsreborn 1.0.0-2` | iOS27 Animations 隐根修复（补钩器补齐漏挂钩子） |
 | [JiboCleaner-fix](https://github.com/Good4790/JiboCleaner-fix) | `byg.iosios.net.jibocleaner 1.5.3-2` / `com.zaka.jibocleaner 1.7.0` | 清道夫修复 |
 | [KuGouSVIP](https://github.com/Good4790/KuGouSVIP) | `com.piaosanyan.kugousvip 1.6.0` | 酷狗 VIP |
 | [NewTerm3-fix](https://github.com/Good4790/NewTerm3-fix) | `ws.hbang.newterm33 3.0.7` | NewTerm3 终端面板两侧遮挡修复 |
