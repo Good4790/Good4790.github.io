@@ -161,9 +161,9 @@ SHA256: 75aa30a1034c8db4a1f61fff4e3798256faca64480104e15dcdc20b13336d219
 
 Package: com.Good4790.cr4shed
 Name: Cr4shed 崩溃报告
-Version: 5.0.0
+Version: 5.1.0
 Architecture: iphoneos-arm64e
-Description: 崩溃日志记录与智能分析工具（RootHide 适配）。自动生成中文分析结论与可疑模块定位，支持报告备注持久保存、崩溃横幅通知直达详情、全界面汉化、报告行与左滑按钮统一圆角。
+Description: 崩溃日志记录与智能分析工具（RootHide 适配）。自动生成中文分析结论与可疑模块定位，支持系统崩溃日志读取、崩溃横幅通知直达详情、全界面汉化、报告行与左滑按钮统一圆角。
 Maintainer: Good4790
 Author: Muirey03
 Section: Tweaks
@@ -171,10 +171,10 @@ Depends: ellekit, firmware (>= 15.0)
 Conflicts: com.axs.cr4shed, com.Axs.cr4shed
 Replaces: com.axs.cr4shed, com.Axs.cr4shed
 Provides: com.muirey03.cr4shed
-Filename: debs/com.Good4790_5.0.0_iphoneos-arm64e.deb
-Size: 250668
-MD5sum: 01f394e0bb5c88d64393132fa251e94a
-SHA256: 1e23ff365decb2b49031ce6ec64880456eb54663c2eb7b12d6fe6fe64d141575
+Filename: debs/com.Good4790_5.1.0_iphoneos-arm64e.deb
+Size: 277704
+MD5sum: a4dbb3a7a2dd1a71c83f9d98926f9cc8
+SHA256: f7df8165c189a5bda212edeb394ca8b0d8b6dc0a51121f9f2d476689dcc9db9a
 
 Package: com.example.noticelisttweak
 Section: Tweaks
